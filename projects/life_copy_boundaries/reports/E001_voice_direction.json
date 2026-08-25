@@ -1,0 +1,807 @@
+{
+  "backend": "edge",
+  "pace_percent": 22,
+  "available_voices": [
+    "zh-CN-XiaoxiaoNeural",
+    "zh-CN-XiaoyiNeural",
+    "zh-CN-YunjianNeural",
+    "zh-CN-YunxiNeural",
+    "zh-CN-YunxiaNeural",
+    "zh-CN-YunyangNeural",
+    "zh-CN-liaoning-XiaobeiNeural",
+    "zh-CN-shaanxi-XiaoniNeural"
+  ],
+  "shots": [
+    {
+      "shot_id": "E001_SC01_SH01",
+      "duration_s": 6.918,
+      "output": "assets/audio/E001_SC01_SH01.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "今天体验的人生副本是：一辈子不会拒绝任何人。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "tension",
+          "intensity": 0.72,
+          "rate_percent": 34,
+          "pitch_hz": 4,
+          "volume_percent": 2,
+          "delivery": "前半句清晰克制，冒号后放慢",
+          "pause_after_s": 0.35,
+          "file": "assets/audio/lines/E001_SC01_SH01_01_b3cf8fdb31a9.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "你会得到所有人的好评——除了最亲近的人。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "hurt",
+          "intensity": 0.64,
+          "rate_percent": 22,
+          "pitch_hz": -10,
+          "volume_percent": -9,
+          "delivery": "“除了”前停顿，结尾压低",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC01_SH01_02_7396a300ade4.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC02_SH02",
+      "duration_s": 6.698,
+      "output": "assets/audio/E001_SC02_SH02.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "九岁，弟弟打碎花瓶。你抢先开了口。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "neutral",
+          "intensity": 0.35,
+          "rate_percent": 32,
+          "pitch_hz": 0,
+          "volume_percent": -2,
+          "delivery": "",
+          "pause_after_s": 0.18,
+          "file": "assets/audio/lines/E001_SC02_SH02_01_5138c302a8ad.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "童年的你",
+          "text": "是我碰的。",
+          "voice": "zh-CN-XiaoyiNeural",
+          "emotion": "fear",
+          "intensity": 0.48,
+          "rate_percent": 40,
+          "pitch_hz": 11,
+          "volume_percent": 0,
+          "delivery": "很轻，尾音发虚",
+          "pause_after_s": 0.22,
+          "file": "assets/audio/lines/E001_SC02_SH02_02_d8684a5da21f.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "母亲",
+          "text": "还是你懂事。",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "emotion": "warm",
+          "intensity": 0.45,
+          "rate_percent": 26,
+          "pitch_hz": 6,
+          "volume_percent": -4,
+          "delivery": "带安慰，但无意中完成奖励",
+          "pause_after_s": 0.25,
+          "file": "assets/audio/lines/E001_SC02_SH02_03_6a5114d59140.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC03_SH03",
+      "duration_s": 7.744,
+      "output": "assets/audio/E001_SC03_SH03.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "值日没人来，你扫；小组作业没人写，你补。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "neutral",
+          "intensity": 0.42,
+          "rate_percent": 36,
+          "pitch_hz": 0,
+          "volume_percent": -2,
+          "delivery": "节奏稍快，像动作清单",
+          "pause_after_s": 0.12,
+          "file": "assets/audio/lines/E001_SC03_SH03_01_27e3732644fb.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "童年的你",
+          "text": "我来。",
+          "voice": "zh-CN-XiaoyiNeural",
+          "emotion": "warm",
+          "intensity": 0.4,
+          "rate_percent": 26,
+          "pitch_hz": 2,
+          "volume_percent": -4,
+          "delivery": "抢在别人开口前回答",
+          "pause_after_s": 0.2,
+          "file": "assets/audio/lines/E001_SC03_SH03_02_c3e068b8c592.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "只要有人皱眉，这两个字就会自动跑出来。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "tension",
+          "intensity": 0.48,
+          "rate_percent": 34,
+          "pitch_hz": 3,
+          "volume_percent": 1,
+          "delivery": "",
+          "pause_after_s": 0.2,
+          "file": "assets/audio/lines/E001_SC03_SH03_03_46baaf426dde.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC04_SH04",
+      "duration_s": 5.822,
+      "output": "assets/audio/E001_SC04_SH04.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "成年的你",
+          "text": "好的，我来。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "warm",
+          "intensity": 0.38,
+          "rate_percent": 26,
+          "pitch_hz": 2,
+          "volume_percent": -4,
+          "delivery": "下意识地快答",
+          "pause_after_s": 0.12,
+          "file": "assets/audio/lines/E001_SC04_SH04_01_1a48881c2429.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "凌晨两点，你替同事改完方案。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "neutral",
+          "intensity": 0.43,
+          "rate_percent": 32,
+          "pitch_hz": 0,
+          "volume_percent": -3,
+          "delivery": "",
+          "pause_after_s": 0.15,
+          "file": "assets/audio/lines/E001_SC04_SH04_02_572006119af3.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "同事们",
+          "text": "还是你靠谱！",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "emotion": "joy",
+          "intensity": 0.66,
+          "rate_percent": 42,
+          "pitch_hz": 9,
+          "volume_percent": 2,
+          "delivery": "",
+          "pause_after_s": 0.2,
+          "file": "assets/audio/lines/E001_SC04_SH04_03_cf6711b76d06.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC05_SH05",
+      "duration_s": 8.074,
+      "output": "assets/audio/E001_SC05_SH05.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "成年的你",
+          "text": "就一小时，我很快回来。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "warm",
+          "intensity": 0.48,
+          "rate_percent": 26,
+          "pitch_hz": 3,
+          "volume_percent": -4,
+          "delivery": "带歉意，但说得过于熟练",
+          "pause_after_s": 0.2,
+          "file": "assets/audio/lines/E001_SC05_SH05_01_ec35e52fe208.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "回家时，蜡烛烧尽，奶油已经塌了。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "hurt",
+          "intensity": 0.58,
+          "rate_percent": 26,
+          "pitch_hz": -9,
+          "volume_percent": -9,
+          "delivery": "",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC05_SH05_02_5e06d389ddfb.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "妻子",
+          "text": "没关系，菜我收了。",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "emotion": "hurt",
+          "intensity": 0.52,
+          "rate_percent": 22,
+          "pitch_hz": -9,
+          "volume_percent": -8,
+          "delivery": "平静到没有争吵，短停顿后说后半句",
+          "pause_after_s": 0.25,
+          "file": "assets/audio/lines/E001_SC05_SH05_03_929c8bc81c82.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC06_SH06",
+      "duration_s": 8.568,
+      "output": "assets/audio/E001_SC06_SH06.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "老板",
+          "text": "年轻人，多担待。以后不会亏待你。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "tension",
+          "intensity": 0.62,
+          "rate_percent": 34,
+          "pitch_hz": -16,
+          "volume_percent": 6,
+          "delivery": "不提高音量，用承诺施压",
+          "pause_after_s": 0.22,
+          "file": "assets/audio/lines/E001_SC06_SH06_01_9662a9e4acb0.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "你看见真正犯错的人低着头，还是签了字。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "shame",
+          "intensity": 0.7,
+          "rate_percent": 16,
+          "pitch_hz": -8,
+          "volume_percent": -11,
+          "delivery": "",
+          "pause_after_s": 0.25,
+          "file": "assets/audio/lines/E001_SC06_SH06_02_864698f1b032.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "成年的你",
+          "text": "好。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "shame",
+          "intensity": 0.6,
+          "rate_percent": 20,
+          "pitch_hz": -7,
+          "volume_percent": -16,
+          "delivery": "几乎听不见",
+          "pause_after_s": 0.25,
+          "file": "assets/audio/lines/E001_SC06_SH06_03_34b0e6a7344d.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC07_SH07",
+      "duration_s": 7.582,
+      "output": "assets/audio/E001_SC07_SH07.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "三个月后，升职的是那个同事。你的处分还在档案里。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "hurt",
+          "intensity": 0.65,
+          "rate_percent": 22,
+          "pitch_hz": -10,
+          "volume_percent": -9,
+          "delivery": "",
+          "pause_after_s": 0.18,
+          "file": "assets/audio/lines/E001_SC07_SH07_01_facb6c303be9.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "你第一个鼓掌，还替他订了庆功蛋糕。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "shame",
+          "intensity": 0.56,
+          "rate_percent": 20,
+          "pitch_hz": -7,
+          "volume_percent": -10,
+          "delivery": "轻微反讽，不夸张",
+          "pause_after_s": 0.25,
+          "file": "assets/audio/lines/E001_SC07_SH07_02_140302c87136.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC08_SH08",
+      "duration_s": 7.108,
+      "output": "assets/audio/E001_SC08_SH08.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "妻子没有安慰你。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "tension",
+          "intensity": 0.58,
+          "rate_percent": 34,
+          "pitch_hz": 3,
+          "volume_percent": 1,
+          "delivery": "",
+          "pause_after_s": 0.3,
+          "file": "assets/audio/lines/E001_SC08_SH08_01_a6c87d9029ec.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "妻子",
+          "text": "你不是对所有人都好。",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "emotion": "hurt",
+          "intensity": 0.68,
+          "rate_percent": 18,
+          "pitch_hz": -10,
+          "volume_percent": -10,
+          "delivery": "",
+          "pause_after_s": 0.22,
+          "file": "assets/audio/lines/E001_SC08_SH08_02_cd5f66bed7a3.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "妻子",
+          "text": "你只是最敢亏待，确定不会离开你的人。",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "emotion": "anger",
+          "intensity": 0.74,
+          "rate_percent": 34,
+          "pitch_hz": -7,
+          "volume_percent": 4,
+          "delivery": "不喊，逐字说清",
+          "pause_after_s": 0.3,
+          "file": "assets/audio/lines/E001_SC08_SH08_03_8b0c751d2e5c.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC09_SH09",
+      "duration_s": 7.026,
+      "output": "assets/audio/E001_SC09_SH09.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "成年的你",
+          "text": "爸爸答应你，六点前一定到。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "warm",
+          "intensity": 0.62,
+          "rate_percent": 26,
+          "pitch_hz": 3,
+          "volume_percent": -5,
+          "delivery": "",
+          "pause_after_s": 0.18,
+          "file": "assets/audio/lines/E001_SC09_SH09_01_ae02f719f400.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "五点四十，同事发来一句。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "tension",
+          "intensity": 0.62,
+          "rate_percent": 36,
+          "pitch_hz": 4,
+          "volume_percent": 2,
+          "delivery": "",
+          "pause_after_s": 0.15,
+          "file": "assets/audio/lines/E001_SC09_SH09_02_288bb8dfc9de.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "同事",
+          "text": "最后帮我改一页，就一页。",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "emotion": "urgency",
+          "intensity": 0.64,
+          "rate_percent": 45,
+          "pitch_hz": 7,
+          "volume_percent": 6,
+          "delivery": "",
+          "pause_after_s": 0.24,
+          "file": "assets/audio/lines/E001_SC09_SH09_03_c9c07050071f.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC10_SH10",
+      "duration_s": 8.742,
+      "output": "assets/audio/E001_SC10_SH10.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "一页，变成十七页。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "tension",
+          "intensity": 0.78,
+          "rate_percent": 32,
+          "pitch_hz": 4,
+          "volume_percent": 2,
+          "delivery": "",
+          "pause_after_s": 0.32,
+          "file": "assets/audio/lines/E001_SC10_SH10_01_2c266a696b96.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "女儿一直看着那把空椅子。轮到她时，她忘了准备一个月的台词。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "hurt",
+          "intensity": 0.82,
+          "rate_percent": 16,
+          "pitch_hz": -11,
+          "volume_percent": -11,
+          "delivery": "",
+          "pause_after_s": 0.32,
+          "file": "assets/audio/lines/E001_SC10_SH10_02_77336baf6bd0.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "女儿",
+          "text": "爸爸……",
+          "voice": "zh-CN-XiaoyiNeural",
+          "emotion": "fear",
+          "intensity": 0.74,
+          "rate_percent": 40,
+          "pitch_hz": 13,
+          "volume_percent": -16,
+          "delivery": "小声，停在没说完的地方",
+          "pause_after_s": 0.35,
+          "file": "assets/audio/lines/E001_SC10_SH10_03_bd1c6b849105.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC11_SH11",
+      "duration_s": 5.98,
+      "output": "assets/audio/E001_SC11_SH11.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "女儿",
+          "text": "爸爸，我也要像你一样懂事吗？",
+          "voice": "zh-CN-XiaoyiNeural",
+          "emotion": "hurt",
+          "intensity": 0.68,
+          "rate_percent": 18,
+          "pitch_hz": -10,
+          "volume_percent": -10,
+          "delivery": "",
+          "pause_after_s": 0.35,
+          "file": "assets/audio/lines/E001_SC11_SH11_01_541ae0ef6b5b.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "这次，你没能说出“没关系”。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "shame",
+          "intensity": 0.76,
+          "rate_percent": 14,
+          "pitch_hz": -8,
+          "volume_percent": -10,
+          "delivery": "",
+          "pause_after_s": 0.35,
+          "file": "assets/audio/lines/E001_SC11_SH11_02_3ddf72737b10.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC12_SH12",
+      "duration_s": 7.932,
+      "output": "assets/audio/E001_SC12_SH12.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "第二天，老板又推来一份责任书。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "tension",
+          "intensity": 0.72,
+          "rate_percent": 34,
+          "pitch_hz": 4,
+          "volume_percent": 2,
+          "delivery": "",
+          "pause_after_s": 0.2,
+          "file": "assets/audio/lines/E001_SC12_SH12_01_69c674ff35e9.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "老板",
+          "text": "认下这次事故，副经理就是你。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "tension",
+          "intensity": 0.76,
+          "rate_percent": 34,
+          "pitch_hz": -18,
+          "volume_percent": 8,
+          "delivery": "缓慢、确定，像在给恩赐",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC12_SH12_02_0f7ddea1bfd3.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "门外，所有人都在等你点头。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "fear",
+          "intensity": 0.72,
+          "rate_percent": 40,
+          "pitch_hz": 13,
+          "volume_percent": 0,
+          "delivery": "",
+          "pause_after_s": 0.3,
+          "file": "assets/audio/lines/E001_SC12_SH12_03_2c4ef972966e.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC13_SH13",
+      "duration_s": 8.44,
+      "output": "assets/audio/E001_SC13_SH13.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "你打开保存的邮件记录。第一次，没有先道歉。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "resolve",
+          "intensity": 0.78,
+          "rate_percent": 26,
+          "pitch_hz": -5,
+          "volume_percent": 4,
+          "delivery": "",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC13_SH13_01_9d6b1875d04d.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "成年的你",
+          "text": "这不是我的责任。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "resolve",
+          "intensity": 0.86,
+          "rate_percent": 24,
+          "pitch_hz": -6,
+          "volume_percent": 10,
+          "delivery": "不喊，正视老板",
+          "pause_after_s": 0.25,
+          "file": "assets/audio/lines/E001_SC13_SH13_02_abea5bfb815e.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "成年的你",
+          "text": "我也不会再替别人签字。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "resolve",
+          "intensity": 0.94,
+          "rate_percent": 24,
+          "pitch_hz": -10,
+          "volume_percent": 12,
+          "delivery": "声音稳，句号落地",
+          "pause_after_s": 0.35,
+          "file": "assets/audio/lines/E001_SC13_SH13_03_fb13befbda45.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC14_SH14",
+      "duration_s": 6.56,
+      "output": "assets/audio/E001_SC14_SH14.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "晋升取消，你被调去冷部门。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "hurt",
+          "intensity": 0.66,
+          "rate_percent": 18,
+          "pitch_hz": -10,
+          "volume_percent": -9,
+          "delivery": "",
+          "pause_after_s": 0.18,
+          "file": "assets/audio/lines/E001_SC14_SH14_01_d8696bcecf55.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "同事",
+          "text": "他现在变得真自私。",
+          "voice": "zh-CN-XiaoxiaoNeural",
+          "emotion": "anger",
+          "intensity": 0.5,
+          "rate_percent": 36,
+          "pitch_hz": -5,
+          "volume_percent": -4,
+          "delivery": "远处窃窃私语",
+          "pause_after_s": 0.2,
+          "file": "assets/audio/lines/E001_SC14_SH14_02_afa3a4bd3347.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "是的，你确实变了。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "resolve",
+          "intensity": 0.66,
+          "rate_percent": 24,
+          "pitch_hz": -5,
+          "volume_percent": 6,
+          "delivery": "",
+          "pause_after_s": 0.3,
+          "file": "assets/audio/lines/E001_SC14_SH14_03_43036f3964d1.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC15_SH15",
+      "duration_s": 9.952,
+      "output": "assets/audio/E001_SC15_SH15.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "下一场演出，你提前二十分钟坐到台下。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "warm",
+          "intensity": 0.58,
+          "rate_percent": 26,
+          "pitch_hz": 3,
+          "volume_percent": -4,
+          "delivery": "",
+          "pause_after_s": 0.2,
+          "file": "assets/audio/lines/E001_SC15_SH15_01_04732070158e.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "女儿先愣了一下，才把纸星星贴回你的椅背。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "relief",
+          "intensity": 0.7,
+          "rate_percent": 20,
+          "pitch_hz": -3,
+          "volume_percent": -3,
+          "delivery": "",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC15_SH15_02_7fcee431b44f.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "成年的你",
+          "text": "对不起。爸爸这次在。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "hurt",
+          "intensity": 0.62,
+          "rate_percent": 16,
+          "pitch_hz": -10,
+          "volume_percent": -9,
+          "delivery": "",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC15_SH15_03_fc14ed39117d.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC16_SH16",
+      "duration_s": 9.508,
+      "output": "assets/audio/E001_SC16_SH16.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "母亲住院，你仍然去照顾。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "warm",
+          "intensity": 0.55,
+          "rate_percent": 26,
+          "pitch_hz": 3,
+          "volume_percent": -4,
+          "delivery": "",
+          "pause_after_s": 0.17,
+          "file": "assets/audio/lines/E001_SC16_SH16_01_0bf27bf64029.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "年长的你",
+          "text": "周二周四我来。其他时间，大家一起分。",
+          "voice": "zh-CN-YunxiNeural",
+          "emotion": "resolve",
+          "intensity": 0.68,
+          "rate_percent": 24,
+          "pitch_hz": -5,
+          "volume_percent": 4,
+          "delivery": "平静、清楚，不解释过多",
+          "pause_after_s": 0.25,
+          "file": "assets/audio/lines/E001_SC16_SH16_02_874da5a64cad.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "有人不高兴，你没有急着把话收回去。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "relief",
+          "intensity": 0.56,
+          "rate_percent": 24,
+          "pitch_hz": -2,
+          "volume_percent": -3,
+          "delivery": "",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC16_SH16_03_2fcdca477887.wav"
+        }
+      ]
+    },
+    {
+      "shot_id": "E001_SC17_SH17",
+      "duration_s": 10.92,
+      "output": "assets/audio/E001_SC17_SH17.wav",
+      "lines": [
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "你失去过好评、一次晋升，和几个只爱你顺从的人。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "hurt",
+          "intensity": 0.58,
+          "rate_percent": 26,
+          "pitch_hz": -9,
+          "volume_percent": -9,
+          "delivery": "",
+          "pause_after_s": 0.28,
+          "file": "assets/audio/lines/E001_SC17_SH17_01_8b1a314febc1.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "却没再把最重要的人，排在最后。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "relief",
+          "intensity": 0.72,
+          "rate_percent": 26,
+          "pitch_hz": -3,
+          "volume_percent": -3,
+          "delivery": "",
+          "pause_after_s": 0.35,
+          "file": "assets/audio/lines/E001_SC17_SH17_02_5c6d252f6f53.wav"
+        },
+        {
+          "backend": "edge",
+          "speaker": "旁白",
+          "text": "副本结束。真正的善良，不该拿自己的一生垫付。",
+          "voice": "zh-CN-YunyangNeural",
+          "emotion": "resolve",
+          "intensity": 0.72,
+          "rate_percent": 28,
+          "pitch_hz": -6,
+          "volume_percent": 2,
+          "delivery": "最后一句稳定，不煽情，句号后留白",
+          "pause_after_s": 0.45,
+          "file": "assets/audio/lines/E001_SC17_SH17_03_b17ad0fb9c5d.wav"
+        }
+      ]
+    }
+  ]
+}

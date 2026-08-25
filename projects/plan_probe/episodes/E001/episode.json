@@ -1,0 +1,413 @@
+{
+  "episode_id": "E001",
+  "title": "零点来信",
+  "logline": "雨夜收到神秘黑信，林默在都市奇幻事件中与黑影对峙，吊坠与星光揭示隐藏命运。",
+  "style_bible": "9:16竖屏、2D国漫、都市奇幻、旁白驱动，视觉风格融合霓虹雨夜与超自然光影。",
+  "output_ratio": "9:16",
+  "output_width": 1080,
+  "output_height": 1920,
+  "fps": 24,
+  "characters": [
+    {
+      "character_id": "char_1",
+      "name": "林默",
+      "description": "年轻女快递员，短发干练，常穿橙色制服，眼神警惕。",
+      "visual_anchor": "橙色雨衣+黑色短发+银色吊坠",
+      "voice": "Microsoft Huihui Desktop",
+      "reference": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      }
+    },
+    {
+      "character_id": "char_2",
+      "name": "黑影",
+      "description": "无脸人形阴影，边缘模糊，行动无声，具压迫感。",
+      "visual_anchor": "纯黑剪影+无面部特征+动态扭曲轮廓",
+      "voice": "None",
+      "reference": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "E001_SC01_SH01",
+      "duration_s": 5.0,
+      "narrative_function": "Establish setting and mood",
+      "narration": "雨夜，林默送完最后一单。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "城市街道雨夜",
+      "frame_prompt": "2D Chinese animation style, rainy night city street, delivery girl in orange raincoat holding package, neon reflections on wet pavement, cinematic lighting",
+      "motion_prompt": "slow camera pan across empty street, gentle rain falling, distant traffic lights flickering",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "image_to_video",
+      "seed": 1001,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH02",
+      "duration_s": 5.0,
+      "narrative_function": "Introduce inciting incident",
+      "narration": "她收到一封没有地址的黑信。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "街道角落",
+      "frame_prompt": "close-up of delivery girl's hand receiving a black envelope with no address, dark background, dramatic spotlight on envelope",
+      "motion_prompt": "hand slowly reaching out to take the envelope, slight tremor in fingers",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "still_motion",
+      "seed": 1002,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH03",
+      "duration_s": 5.0,
+      "narrative_function": "Reveal message and tension",
+      "narration": "信上只有一句：别回头。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "街道近景",
+      "frame_prompt": "extreme close-up of black envelope with white Chinese characters '别回头' appearing one by one, girl's wide eyes reflecting the text",
+      "motion_prompt": "text materializes slowly on envelope surface, subtle eye movement of character",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "image_to_video",
+      "seed": 1003,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH04",
+      "duration_s": 5.0,
+      "narrative_function": "Environmental reaction",
+      "narration": "路灯逐盏熄灭。",
+      "character_ids": [],
+      "location": "街道全景",
+      "frame_prompt": "wide shot of city street at night, streetlights turning off one by one from left to right, deep shadows growing",
+      "motion_prompt": "sequential dimming of streetlights, wind rustling leaves, darkening atmosphere",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "image_to_video",
+      "seed": 1004,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH05",
+      "duration_s": 5.0,
+      "narrative_function": "Threat emergence",
+      "narration": "橱窗倒影中出现无脸黑影。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "商店橱窗",
+      "frame_prompt": "reflection in shop window showing faceless black humanoid figure behind girl, distorted glass effect, eerie glow",
+      "motion_prompt": "shadow slowly forming in reflection, subtle distortion of glass surface",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "still_motion",
+      "seed": 1005,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH06",
+      "duration_s": 5.0,
+      "narrative_function": "Emotional trigger",
+      "narration": "母亲留下的银色吊坠突然发光。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "胸前特写",
+      "frame_prompt": "close-up of silver pendant around neck glowing with soft blue light, raindrops on skin, intense focus on jewelry",
+      "motion_prompt": "pendant pulsing with light, slight movement of chain as character breathes",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "image_to_video",
+      "seed": 1006,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH07",
+      "duration_s": 5.0,
+      "narrative_function": "Escape sequence",
+      "narration": "林默逃进废弃地铁站。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "地铁站入口",
+      "frame_prompt": "delivery girl running into abandoned subway station entrance, dark tunnel ahead, wet concrete walls, emergency exit sign flickering",
+      "motion_prompt": "fast forward motion of character entering tunnel, camera following from behind",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "image_to_video",
+      "seed": 1007,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH08",
+      "duration_s": 5.0,
+      "narrative_function": "Confrontation setup",
+      "narration": "却被黑影堵住出口。",
+      "character_ids": [
+        "char_1",
+        "char_2"
+      ],
+      "location": "地铁站台",
+      "frame_prompt": "faceless black figure blocking subway exit, girl trapped in foreground, oppressive darkness surrounding them",
+      "motion_prompt": "shadow slowly advancing toward camera, character freezing in place",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "still_motion",
+      "seed": 1008,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH09",
+      "duration_s": 5.0,
+      "narrative_function": "Climactic action (rewritten as close-up)",
+      "narration": "她撕开黑信，星光冲出。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "手部特写",
+      "frame_prompt": "extreme close-up of hands tearing open black envelope, bright starlight bursting outward, particles flying in slow motion",
+      "motion_prompt": "tearing motion of paper, explosive burst of light radiating outward",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "image_to_video",
+      "seed": 1009,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH10",
+      "duration_s": 5.0,
+      "narrative_function": "Resolution of threat",
+      "narration": "黑影在光中消散。",
+      "character_ids": [
+        "char_2"
+      ],
+      "location": "环境镜头",
+      "frame_prompt": "black silhouette dissolving into sparkling particles against bright light background, ethereal fade-out effect",
+      "motion_prompt": "particles floating upward and vanishing, light intensifying then fading",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "still_motion",
+      "seed": 1010,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH11",
+      "duration_s": 5.0,
+      "narrative_function": "New warning revealed",
+      "narration": "信纸浮现新的警告：明早七点，不要上那班车。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "信纸特写",
+      "frame_prompt": "close-up of now-white envelope with new Chinese text appearing line by line, held in trembling hands",
+      "motion_prompt": "text materializing slowly on paper, slight shake of hands holding it",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "image_to_video",
+      "seed": 1011,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    },
+    {
+      "shot_id": "E001_SC01_SH12",
+      "duration_s": 5.0,
+      "narrative_function": "Final setup for next episode",
+      "narration": "清晨，站台黑信出现第二行字。",
+      "character_ids": [
+        "char_1"
+      ],
+      "location": "火车站台清晨",
+      "frame_prompt": "morning train station platform, girl standing alone looking at black envelope with second line of text visible, distant train stopped at red signal",
+      "motion_prompt": "slow zoom out from envelope to full scene, train lights blinking in distance",
+      "negative_prompt": "identity drift, outfit change, extra limbs, text, logo",
+      "render_mode": "still_motion",
+      "seed": 1012,
+      "status": "DRAFT",
+      "frame": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": null
+    }
+  ]
+}

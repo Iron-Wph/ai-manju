@@ -1,0 +1,35 @@
+﻿[Script Info]
+Title: 都可以先生
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Subtitle,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00101826,&HA0000000,-1,0,0,0,100,100,1,0,1,3,1,2,80,80,150,1
+Style: AILabel,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H80101826,&H80000000,0,0,0,0,100,100,0,0,3,1,0,7,30,30,30,1
+Style: Title,Microsoft YaHei,42,&H00FFFFFF,&H000000FF,&H00101826,&H90000000,-1,0,0,0,100,100,2,0,1,2,1,8,50,50,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:02:23.50,AILabel,,0,0,0,,AI生成内容
+Dialogue: 1,0:00:00.00,0:00:03.00,Title,,0,0,0,,都可以先生
+Dialogue: 0,0:00:00.00,0:00:07.50,Subtitle,,0,0,0,,今天体验的人生副本是：\N一辈子不会拒绝任何人。\N你会得到所有人的好评——除了最亲\N近的人。
+Dialogue: 0,0:00:07.50,0:00:15.00,Subtitle,,0,0,0,,九岁，弟弟打碎花瓶。你抢先说：\N“是我碰的。”母亲摸摸你的头：\N“还是你懂事。”
+Dialogue: 0,0:00:15.00,0:00:23.50,Subtitle,,0,0,0,,从那以后，值日没人来，你扫；\N小组作业没人写，你补。\N只要有人皱眉，你就先说：“我来。\N”
+Dialogue: 0,0:00:23.50,0:00:30.00,Subtitle,,0,0,0,,工作后，你的回复永远是“好的”。\N凌晨两点替同事改完方案，\N第二天全组都夸你靠谱。
+Dialogue: 0,0:00:30.00,0:00:38.50,Subtitle,,0,0,0,,结婚纪念日，同事求你代班。\N你说只晚一小时。回家时，\N蜡烛烧尽，奶油已经塌了。
+Dialogue: 0,0:00:38.50,0:00:47.50,Subtitle,,0,0,0,,项目出错，老板把责任书推给你：\N“年轻人，多担待。\N”你看见真正犯错的人低着头，\N还是签了字。
+Dialogue: 0,0:00:47.50,0:00:55.50,Subtitle,,0,0,0,,三个月后，晋升名单上是那个同事。\N你的处分还在档案里。\N你第一个鼓掌，还替他订了庆功蛋糕\N。
+Dialogue: 0,0:00:55.50,0:01:03.50,Subtitle,,0,0,0,,妻子没有安慰你。她说：\N“你不是对所有人都好。\N你只是最敢亏待确定不会离开你的人\N。”
+Dialogue: 0,0:01:03.50,0:01:11.00,Subtitle,,0,0,0,,你答应女儿，六点前一定到剧场。\N五点四十，同事发来一句：\N“最后帮我改一页。”
+Dialogue: 0,0:01:11.00,0:01:20.50,Subtitle,,0,0,0,,一页变成十七页。女儿上台后，\N一直看着那把空椅子。轮到她时，\N她忘了准备一个月的台词。
+Dialogue: 0,0:01:20.50,0:01:27.00,Subtitle,,0,0,0,,回家后，女儿问：“爸爸，\N我也要像你一样懂事吗？”这次，\N你没能说出“没关系”。
+Dialogue: 0,0:01:27.00,0:01:35.50,Subtitle,,0,0,0,,第二天，老板又推来一份责任书：\N“认下这次事故，副经理就是你。\N”门外，同事们都在等你点头。
+Dialogue: 0,0:01:35.50,0:01:44.50,Subtitle,,0,0,0,,你打开保存的邮件记录，\N第一次没有先道歉：\N“这不是我的责任。\N我也不会再替别人签字。”
+Dialogue: 0,0:01:44.50,0:01:51.50,Subtitle,,0,0,0,,晋升取消，你被调去冷部门。\N同事不再叫你“老好人”，\N有人说你变了。是的，你确实变了。
+Dialogue: 0,0:01:51.50,0:02:02.00,Subtitle,,0,0,0,,下一场演出，你提前二十分钟坐到台\N下。女儿找见你时，先愣了一下，\N才把那颗纸星星贴回椅背。
+Dialogue: 0,0:02:02.00,0:02:12.00,Subtitle,,0,0,0,,母亲住院，你仍去照顾，\N却第一次在家庭群里排班：\N“周二周四我来，其他时间大家分。\N”
+Dialogue: 0,0:02:12.00,0:02:23.50,Subtitle,,0,0,0,,你失去过好评、一次晋升和几个只爱\N你顺从的人，却没再把最重要的人排\N在最后。副本结束：真正的善良，\N不该拿自己的一生垫付。

@@ -1,0 +1,72 @@
+{
+  "passed": true,
+  "total_score": 100.0,
+  "threshold": 82.0,
+  "dimensions": {
+    "story_design": {
+      "score": 15.0,
+      "maximum": 15.0,
+      "evidence": [
+        "蓝图字段 11/11",
+        "行为后果循环 4 轮"
+      ],
+      "issues": []
+    },
+    "causal_chain": {
+      "score": 20.0,
+      "maximum": 20.0,
+      "evidence": [
+        "完整因果镜头 17/17"
+      ],
+      "issues": []
+    },
+    "behavior_and_beats": {
+      "score": 15.0,
+      "maximum": 15.0,
+      "evidence": [
+        "关键节拍 10/10",
+        "完整行为循环 4 轮"
+      ],
+      "issues": []
+    },
+    "tension_curve": {
+      "score": 15.0,
+      "maximum": 15.0,
+      "evidence": [
+        "紧张度范围 3–10",
+        "峰值镜头 13/17",
+        "方向变化 8 次"
+      ],
+      "issues": []
+    },
+    "agency_and_cost": {
+      "score": 15.0,
+      "maximum": 15.0,
+      "evidence": [
+        "主动选择链 3/3"
+      ],
+      "issues": []
+    },
+    "specificity_and_pacing": {
+      "score": 10.0,
+      "maximum": 10.0,
+      "evidence": [
+        "独立场景 17 个",
+        "旁白长度跨度 21 字",
+        "年表连接词 0 处"
+      ],
+      "issues": []
+    },
+    "voice_direction": {
+      "score": 10.0,
+      "maximum": 10.0,
+      "evidence": [
+        "有配音方向镜头 17/17",
+        "说话角色 10 个",
+        "情绪类型 11 种"
+      ],
+      "issues": []
+    }
+  },
+  "blocking_issues": []
+}

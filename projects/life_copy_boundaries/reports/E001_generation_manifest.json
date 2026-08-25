@@ -1,0 +1,1624 @@
+{
+  "episode": {
+    "episode_id": "E001",
+    "title": "都可以先生",
+    "logline": "一个从不拒绝任何人的老好人，在女儿学会他的顺从前，第一次让所有人失望。",
+    "style_bible": "original Chinese 2D editorial animation, expressive hand-drawn characters, clean charcoal contours, restrained cel shading, tactile paper grain, muted blue-gray office palette contrasted with warm amber family light, cinematic vertical framing, psychologically precise gestures, recurring empty-chair motif, no resemblance to existing IP",
+    "output_ratio": "9:16",
+    "output_width": 1080,
+    "output_height": 1920,
+    "fps": 24,
+    "story_design": {
+      "premise": "一个把“被需要”误认成“被爱”的人，用一生学习有边界地善良。",
+      "hook_question": "如果你从不拒绝任何人，最后最先失去的会是谁？",
+      "protagonist_want": "成为所有人口中懂事、可靠、不会添麻烦的好人。",
+      "protagonist_need": "明白拒绝不是伤害，边界才让善意能够长久。",
+      "false_belief": "只要让别人满意，自己就不会被抛下。",
+      "core_habit": "别人一开口，他就先说“好”，再牺牲自己的时间、功劳和承诺。",
+      "stakes": "职业信用被消耗，伴侣失望，女儿学会压抑需求，最终失去亲密关系。",
+      "inciting_incident": "他为同事代班，第一次缺席与妻子的结婚纪念日。",
+      "midpoint_reversal": "替团队背锅后，真正犯错的人拿走了晋升，妻子指出他的好只是在亏待家人。",
+      "crisis_choice": "接受老板的背锅换晋升，或公开证据、失去机会并承担被孤立的代价。",
+      "climax_action": "在会议上拒绝认责，出示证据，并明确不再替别人签字。",
+      "ending_change": "他仍然照顾别人，但开始限定时间、分配责任；失去晋升和部分关系，修复了家庭信任。",
+      "theme": "没有边界的善良，会把最亲近的人变成最容易被牺牲的人。",
+      "behavior_consequences": [
+        {
+          "trigger": "弟弟打碎花瓶，母亲追问责任。",
+          "behavior": "九岁的他替弟弟认错，把害怕和委屈咽回去。",
+          "immediate_reward": "母亲夸他懂事，并给了他拥抱。",
+          "delayed_cost": "他把压抑自己与获得爱绑定在一起。",
+          "affected_person": "童年的自己",
+          "escalation": "从一次谎言变成日后自动答应所有请求的底层规则。"
+        },
+        {
+          "trigger": "同事临时请求代班，恰逢结婚纪念日。",
+          "behavior": "他取消家庭约定，回复“没事，我来”。",
+          "immediate_reward": "同事和主管称赞他靠谱。",
+          "delayed_cost": "妻子独自等到蛋糕融化，家庭承诺第一次被明确破坏。",
+          "affected_person": "妻子",
+          "escalation": "代价从自己的时间扩大到伴侣的信任。"
+        },
+        {
+          "trigger": "团队项目出错，老板要求有人认责。",
+          "behavior": "他替团队签下责任说明，没有留下真实责任证据。",
+          "immediate_reward": "当场避免冲突，老板承诺以后补偿。",
+          "delayed_cost": "处分进入档案，犯错同事凭他的方案升职。",
+          "affected_person": "自己与妻子",
+          "escalation": "代价从关系失约升级为可记录的职业损失。"
+        },
+        {
+          "trigger": "女儿演出前，同事说“只帮最后一次”。",
+          "behavior": "他留在公司改方案，让家人继续等待。",
+          "immediate_reward": "项目按时提交，他再次避免让同事失望。",
+          "delayed_cost": "女儿面对空椅子忘词，并开始模仿他的自我压抑。",
+          "affected_person": "女儿",
+          "escalation": "错误模式开始传给下一代，危机已不可继续拖延。"
+        }
+      ],
+      "target_tension_curve": [
+        6,
+        3,
+        4,
+        5,
+        6,
+        7,
+        5,
+        8,
+        7,
+        9,
+        6,
+        9,
+        10,
+        8,
+        5,
+        4,
+        3
+      ]
+    },
+    "characters": [
+      {
+        "character_id": "char_you_child",
+        "name": "童年的你",
+        "description": "9-year-old Chinese boy, gentle round face, short black hair, mustard school sweater over white shirt, navy shorts, habitually clasped hands and lowered shoulders",
+        "visual_anchor": "round face, short black hair, mustard school sweater, navy shorts, clasped hands",
+        "voice": "zh-CN-XiaoyiNeural",
+        "reference": {
+          "local_path": "assets/characters/char_you_child.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/aaa0d2efcd5c45d7a489c29ba31e30ac.png",
+          "sha256": "08cb785b3fb446f481747cf327602a9ebe4b09f5c9b0d4696e13023231872d3a",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      },
+      {
+        "character_id": "char_you_adult",
+        "name": "成年的你",
+        "description": "35-year-old Chinese man, same gentle round face, short neat black hair, thin rectangular glasses, pale blue office shirt, charcoal trousers, brown watch, polite restrained posture",
+        "visual_anchor": "gentle round face, thin rectangular glasses, pale blue shirt, charcoal trousers, brown watch",
+        "voice": "zh-CN-YunxiNeural",
+        "reference": {
+          "local_path": "assets/characters/char_you_adult.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/bc54412fbe1d4524a56f14c229be41bf.png",
+          "sha256": "d626acceb3d75d08658dfbd09ccc17834ec0c75124158091a1a2b9b674a7aef6",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      },
+      {
+        "character_id": "char_you_elder",
+        "name": "年长的你",
+        "description": "58-year-old Chinese man, older version of the same round-faced person, gray temples, thin rectangular glasses, moss cardigan, brown watch, calmer upright posture",
+        "visual_anchor": "same round face, gray temples, thin rectangular glasses, moss cardigan, brown watch",
+        "voice": "zh-CN-YunxiNeural",
+        "reference": {
+          "local_path": "assets/characters/char_you_elder.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/d73629d6038146c9a5f5fc22539303ca.png",
+          "sha256": "43e6fbd7c288479cdc4b224c2d4ba2ad6abb3487bca7e86ec2e2f810ec14f027",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      },
+      {
+        "character_id": "char_wife",
+        "name": "妻子",
+        "description": "34-year-old Chinese woman, shoulder-length dark chestnut hair, warm observant eyes, rust-red knit cardigan, cream blouse, simple silver ring",
+        "visual_anchor": "shoulder-length dark chestnut hair, rust-red cardigan, cream blouse, silver ring",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "reference": {
+          "local_path": "assets/characters/char_wife.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/cd7b6c0a611c45e3bf7a6020982013b8.png",
+          "sha256": "7cc070bc234eff1d4bb6f6fa520c46ec390b2dc4526bec6fefee048e60178f65",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      },
+      {
+        "character_id": "char_wife_elder",
+        "name": "年长的妻子",
+        "description": "57-year-old Chinese woman, older version of the same woman, shoulder-length dark hair with soft gray strands, warm observant eyes, rust-red cardigan, cream blouse, simple silver ring",
+        "visual_anchor": "same warm observant eyes, shoulder-length dark hair with gray strands, rust-red cardigan, cream blouse, silver ring",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "reference": {
+          "local_path": "assets/characters/char_wife_elder.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/58d2ba7afb24489da6b9add906d87e1c.png",
+          "sha256": "43ba2c8c3057ad104af75a3386481cdbd1d5e20a702109da6d672d1bfab73e03",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      },
+      {
+        "character_id": "char_daughter",
+        "name": "女儿",
+        "description": "8-year-old Chinese girl, two low black ponytails, expressive dark eyes, sunflower-yellow stage dress, small paper star hair clip",
+        "visual_anchor": "two low ponytails, sunflower-yellow dress, paper star hair clip",
+        "voice": "zh-CN-XiaoyiNeural",
+        "reference": {
+          "local_path": "assets/characters/char_daughter.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/89b0fc1069b2466d97cfe7588dcdb190.png",
+          "sha256": "cfeccbe30a2b5266a0e84593db672a1cd0d3a390c1ae8c01d4c1cdc693b30363",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      },
+      {
+        "character_id": "char_daughter_adult",
+        "name": "成年的女儿",
+        "description": "28-year-old Chinese woman, grown version of the same daughter, dark hair in a low ponytail, expressive dark eyes, mustard-yellow blouse, tiny paper-star pendant",
+        "visual_anchor": "expressive dark eyes, low dark ponytail, mustard-yellow blouse, tiny paper-star pendant",
+        "voice": "zh-CN-XiaoxiaoNeural",
+        "reference": {
+          "local_path": "assets/characters/char_daughter_adult.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/4655746e663449668b5642fa0b41b0ea.png",
+          "sha256": "b78d9160b2f78a5109cb29c81e56454da4f8443b2432e92cd2ec1e823e433271",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      },
+      {
+        "character_id": "char_boss",
+        "name": "老板",
+        "description": "48-year-old Chinese male manager, square face, side-parted black hair, dark navy suit, burgundy tie, steel watch, controlled smile",
+        "visual_anchor": "square face, side-parted hair, navy suit, burgundy tie, steel watch",
+        "voice": "zh-CN-YunxiNeural",
+        "reference": {
+          "local_path": "assets/characters/char_boss.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/3ff2586d809a4084b25e828c62d0215a.png",
+          "sha256": "cd7ed0aab461c077592b783885363f88383933ab4bf3dfbcb83e936a543ff01d",
+          "model": "agnes-image-2.1-flash",
+          "seed": null
+        }
+      }
+    ],
+    "shots": [
+      {
+        "shot_id": "E001_SC01_SH01",
+        "duration_s": 7.5,
+        "narrative_function": "用悖论式承诺建立副本规则和终局危险",
+        "narration": "今天体验的人生副本是：一辈子不会拒绝任何人。你会得到所有人的好评——除了最亲近的人。",
+        "beat": "hook",
+        "cause": "你把被需要误认成被爱。",
+        "effect": "观众知道这份好人习惯最终会伤害亲密关系。",
+        "stakes": "一生的关系排序",
+        "story_value": "他人认可",
+        "story_value_charge": 1,
+        "tension": 6,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "今天体验的人生副本是：一辈子不会拒绝任何人。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.72,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.35,
+              "delivery": "前半句清晰克制，冒号后放慢"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "你会得到所有人的好评——除了最亲近的人。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.64,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.28,
+              "delivery": "“除了”前停顿，结尾压低"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_wife",
+          "char_daughter"
+        ],
+        "location": "被人群包围的灰色办公室",
+        "frame_prompt": "An adult Chinese office worker stands surrounded by many outstretched hands holding unfinished folders while, far behind him, his wife and daughter wait beside one empty warm chair; visual contrast between public approval and private absence",
+        "motion_prompt": "Hands slowly pass more folders toward him; he accepts one, while focus racks to the wife and daughter beside the empty chair",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "image_to_video",
+        "seed": 3101,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC01_SH01.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_ZtBNapEK9UJtvXeDo2fldatIlcvbT1UB/output.png",
+          "sha256": "98c93c0c0b180421b8634a69bd8b69049a93823f65209b4f0161b60105292fb2",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3101
+        },
+        "video": {
+          "local_path": "assets/videos/E001_SC01_SH01.mp4",
+          "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_hE8VM2Znwp7PhcJjeewuhgS2m7ZFXIGS.mp4",
+          "sha256": "a3164d7af2b7d7b2c2a19a484e5c2511a48bcea8f5af853baa41072474a93762",
+          "model": "agnes-video-v2.0",
+          "seed": 3101
+        },
+        "voice_path": "assets/audio/E001_SC01_SH01.wav"
+      },
+      {
+        "shot_id": "E001_SC02_SH02",
+        "duration_s": 7.5,
+        "narrative_function": "展示错误信念如何在童年被奖励",
+        "narration": "九岁，弟弟打碎花瓶。你抢先说：“是我碰的。”母亲摸摸你的头：“还是你懂事。”",
+        "beat": "imprint",
+        "cause": "弟弟打碎花瓶后害怕受罚。",
+        "effect": "你第一次把替人承担和获得母爱绑定。",
+        "stakes": "自我价值的形成",
+        "story_value": "安全感",
+        "story_value_charge": 1,
+        "tension": 3,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "九岁，弟弟打碎花瓶。你抢先开了口。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "neutral",
+              "intensity": 0.35,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.18,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "童年的你",
+            "text": "是我碰的。",
+            "character_id": "char_you_child",
+            "voice": null,
+            "direction": {
+              "emotion": "fear",
+              "intensity": 0.48,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.22,
+              "delivery": "很轻，尾音发虚"
+            }
+          },
+          {
+            "speaker": "母亲",
+            "text": "还是你懂事。",
+            "character_id": null,
+            "voice": "zh-CN-XiaoxiaoNeural",
+            "direction": {
+              "emotion": "warm",
+              "intensity": 0.45,
+              "rate": null,
+              "pitch_semitones": 0.8,
+              "volume_db": null,
+              "pause_after_s": 0.25,
+              "delivery": "带安慰，但无意中完成奖励"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_child"
+        ],
+        "location": "童年客厅的碎花瓶旁",
+        "frame_prompt": "A nine-year-old Chinese boy in a mustard school sweater stands in front of a shattered ceramic vase, shielding a smaller brother outside the frame; an adult woman's hand gently touches his head while his clasped fingers reveal fear",
+        "motion_prompt": "The mother's hand pats his hair; his shoulders relax but his clasped fingers tighten, slow close push toward the hidden tension",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3102,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC02_SH02.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_aXm7n6VHRJZaQem9nbapqYbgX1cpP2ri/output.png",
+          "sha256": "f501c75c793b9cbcb036c55ad70ff3bde66d7c3a13fd89d8205e1dba83108c6f",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3102
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC02_SH02.wav"
+      },
+      {
+        "shot_id": "E001_SC03_SH03",
+        "duration_s": 8.5,
+        "narrative_function": "建立可反复辨认的讨好行为",
+        "narration": "从那以后，值日没人来，你扫；小组作业没人写，你补。只要有人皱眉，你就先说：“我来。”",
+        "beat": "routine",
+        "cause": "童年的奖励让你害怕别人失望。",
+        "effect": "同学习惯把责任推给你，你也习惯用付出来换安稳。",
+        "stakes": "时间与边界",
+        "story_value": "归属感",
+        "story_value_charge": 1,
+        "tension": 4,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "值日没人来，你扫；小组作业没人写，你补。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "neutral",
+              "intensity": 0.42,
+              "rate": 2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.12,
+              "delivery": "节奏稍快，像动作清单"
+            }
+          },
+          {
+            "speaker": "童年的你",
+            "text": "我来。",
+            "character_id": "char_you_child",
+            "voice": null,
+            "direction": {
+              "emotion": "warm",
+              "intensity": 0.4,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.2,
+              "delivery": "抢在别人开口前回答"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "只要有人皱眉，这两个字就会自动跑出来。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.48,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.2,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_child"
+        ],
+        "location": "放学后的空教室",
+        "frame_prompt": "The same schoolboy sweeps an empty classroom with one hand while completing a group poster with the other; several named desks are empty, late sunlight and a pile of abandoned tasks",
+        "motion_prompt": "Dust moves through sunset light; he switches from broom to pen without resting, brisk montage-like camera slide",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3103,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC03_SH03.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_NWUZKgsgb9sZ5TAF1pttcXn8a2OUliTa/output.png",
+          "sha256": "cd99a364be29c240f4a9d2185fabd133041c72e2792ac38651fba51a39e64752",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3103
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC03_SH03.wav"
+      },
+      {
+        "shot_id": "E001_SC04_SH04",
+        "duration_s": 6.5,
+        "narrative_function": "给出坏习惯的短期奖励，让选择具有诱惑",
+        "narration": "工作后，你的回复永远是“好的”。凌晨两点替同事改完方案，第二天全组都夸你靠谱。",
+        "beat": "reward",
+        "cause": "你已经把快速答应变成自动反应。",
+        "effect": "赞美强化了过度承担，团队开始默认你会收尾。",
+        "stakes": "休息与职业边界",
+        "story_value": "职场认可",
+        "story_value_charge": 1,
+        "tension": 5,
+        "voice_lines": [
+          {
+            "speaker": "成年的你",
+            "text": "好的，我来。",
+            "character_id": "char_you_adult",
+            "voice": null,
+            "direction": {
+              "emotion": "warm",
+              "intensity": 0.38,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.12,
+              "delivery": "下意识地快答"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "凌晨两点，你替同事改完方案。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "neutral",
+              "intensity": 0.43,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.15,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "同事们",
+            "text": "还是你靠谱！",
+            "character_id": null,
+            "voice": "zh-CN-XiaoxiaoNeural",
+            "direction": {
+              "emotion": "joy",
+              "intensity": 0.66,
+              "rate": 3,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.2,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult"
+        ],
+        "location": "凌晨两点的开放办公室",
+        "frame_prompt": "The adult man works alone under cold office lights at 2 a.m., three colleagues' unfinished folders stacked beside his laptop, his phone filled with abstract approval icons, untouched dinner",
+        "motion_prompt": "Clock second hand advances, screen light flickers across tired eyes, a new folder slides onto the pile, slow tightening shot",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3104,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC04_SH04.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_tsWBtPoSf7767NDkFm6xgSG6igUA39AD/output.png",
+          "sha256": "4d36e674b716afc55daef39a8f5ffc5a7db2ce308f0aba44634a2faf7a73fed1",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3104
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC04_SH04.wav"
+      },
+      {
+        "shot_id": "E001_SC05_SH05",
+        "duration_s": 8.5,
+        "narrative_function": "让坏习惯第一次明确伤害家庭承诺",
+        "narration": "结婚纪念日，同事求你代班。你说只晚一小时。回家时，蜡烛烧尽，奶油已经塌了。",
+        "beat": "inciting_incident",
+        "cause": "同事临时求助，而你无法承受拒绝带来的尴尬。",
+        "effect": "妻子第一次独自承担你对外人的承诺。",
+        "stakes": "婚姻信任",
+        "story_value": "家庭承诺",
+        "story_value_charge": -1,
+        "tension": 6,
+        "voice_lines": [
+          {
+            "speaker": "成年的你",
+            "text": "就一小时，我很快回来。",
+            "character_id": "char_you_adult",
+            "voice": null,
+            "direction": {
+              "emotion": "warm",
+              "intensity": 0.48,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.2,
+              "delivery": "带歉意，但说得过于熟练"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "回家时，蜡烛烧尽，奶油已经塌了。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.58,
+              "rate": 2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.28,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "妻子",
+            "text": "没关系，菜我收了。",
+            "character_id": "char_wife",
+            "voice": null,
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.52,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.25,
+              "delivery": "平静到没有争吵，短停顿后说后半句"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_wife"
+        ],
+        "location": "深夜的结婚纪念日餐桌",
+        "frame_prompt": "A late anniversary table: collapsed cream cake, burned-out candles and two cold plates; the wife quietly clears dishes as the adult man enters holding an office folder, warm room gone dim",
+        "motion_prompt": "A final thread of candle smoke curls upward; she removes the second plate without looking at him, slow static emotional frame",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "image_to_video",
+        "seed": 3105,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC05_SH05.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_E8xAymkAz664F1w4fxOttE9eSKHJjscK/output.png",
+          "sha256": "daaa72a3802e1c7464b483a018f56afe599e0b26da6e15a5e61fa4399bb37e90",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3105
+        },
+        "video": {
+          "local_path": "assets/videos/E001_SC05_SH05.mp4",
+          "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_AFYwKd4SQNiBB0HA4sJKh7NwoFrBRlTO.mp4",
+          "sha256": "1321172b265bb26049b8cd4eb14b7190f903bad3056ac8c101785d2b67a2a314",
+          "model": "agnes-video-v2.0",
+          "seed": 3105
+        },
+        "voice_path": "assets/audio/E001_SC05_SH05.wav"
+      },
+      {
+        "shot_id": "E001_SC06_SH06",
+        "duration_s": 9.0,
+        "narrative_function": "把讨好升级为可记录的职业损失",
+        "narration": "项目出错，老板把责任书推给你：“年轻人，多担待。”你看见真正犯错的人低着头，还是签了字。",
+        "beat": "escalation",
+        "cause": "老板利用了你一贯不制造冲突的名声。",
+        "effect": "处分进入你的档案，犯错者没有承担后果。",
+        "stakes": "职业信用",
+        "story_value": "公平",
+        "story_value_charge": -1,
+        "tension": 7,
+        "voice_lines": [
+          {
+            "speaker": "老板",
+            "text": "年轻人，多担待。以后不会亏待你。",
+            "character_id": "char_boss",
+            "voice": null,
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.62,
+              "rate": null,
+              "pitch_semitones": -2.0,
+              "volume_db": 1.5,
+              "pause_after_s": 0.22,
+              "delivery": "不提高音量，用承诺施压"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "你看见真正犯错的人低着头，还是签了字。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "shame",
+              "intensity": 0.7,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.25,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "成年的你",
+            "text": "好。",
+            "character_id": "char_you_adult",
+            "voice": null,
+            "direction": {
+              "emotion": "shame",
+              "intensity": 0.6,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": -4.0,
+              "pause_after_s": 0.25,
+              "delivery": "几乎听不见"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_boss"
+        ],
+        "location": "玻璃会议室的责任书前",
+        "frame_prompt": "In a glass meeting room, the navy-suited manager pushes a responsibility form and pen toward the bespectacled employee; a guilty coworker avoids eye contact in the blurred background",
+        "motion_prompt": "The document slides across the table; his pen hovers, then touches paper while the guilty coworker exhales in the background",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "image_to_video",
+        "seed": 3106,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC06_SH06.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_6Z5yhQtaqYxosA9VZMQb6zy4Nf5wOICH/output.png",
+          "sha256": "e48bd338384693c04ddd2a84aa250a07f8eb78850bfad6b5c16a639eccb1e1a9",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3106
+        },
+        "video": {
+          "local_path": "assets/videos/E001_SC06_SH06.mp4",
+          "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_OIqoxbdfMzJNVCy8uW6cKMWiZgPm25HV.mp4",
+          "sha256": "b4a3002d93bf0f41b75db61b312dfe1fc29384bdd9741a2678baf8881ca89015",
+          "model": "agnes-video-v2.0",
+          "seed": 3106
+        },
+        "voice_path": "assets/audio/E001_SC06_SH06.wav"
+      },
+      {
+        "shot_id": "E001_SC07_SH07",
+        "duration_s": 8.0,
+        "narrative_function": "兑现职业代价并给中点前一次低谷喘息",
+        "narration": "三个月后，晋升名单上是那个同事。你的处分还在档案里。你第一个鼓掌，还替他订了庆功蛋糕。",
+        "beat": "consequence",
+        "cause": "你替别人认责，真实功劳与责任都被改写。",
+        "effect": "坏习惯不再只是辛苦，而是直接夺走职业机会。",
+        "stakes": "晋升与自尊",
+        "story_value": "职业回报",
+        "story_value_charge": -1,
+        "tension": 5,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "三个月后，升职的是那个同事。你的处分还在档案里。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.65,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.18,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "你第一个鼓掌，还替他订了庆功蛋糕。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "shame",
+              "intensity": 0.56,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.25,
+              "delivery": "轻微反讽，不夸张"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult"
+        ],
+        "location": "同事晋升的庆功会",
+        "frame_prompt": "The adult man is the first to clap at a coworker's promotion celebration while holding a cake receipt; behind his polite smile, a personnel folder with a red mark rests on his desk",
+        "motion_prompt": "Others cheer in soft focus; his clapping slows, camera lowers from the celebration to the marked personnel folder",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3107,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC07_SH07.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_yWc2gcr8GSGewAmmnOqSeGqpeSsC3R17/output.png",
+          "sha256": "1e3e4f71947eda99cc89be4ec742fc286782e63d76a9e040551e2620b37ceca0",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3107
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC07_SH07.wav"
+      },
+      {
+        "shot_id": "E001_SC08_SH08",
+        "duration_s": 8.0,
+        "narrative_function": "让伴侣击碎主角对‘好人’的自我解释",
+        "narration": "妻子没有安慰你。她说：“你不是对所有人都好。你只是最敢亏待确定不会离开你的人。”",
+        "beat": "midpoint_reversal",
+        "cause": "职业损失与纪念日缺席叠加，妻子看清了重复模式。",
+        "effect": "你第一次发现所谓善良也可能是一种逃避。",
+        "stakes": "婚姻是否还能相信你的承诺",
+        "story_value": "自我认知",
+        "story_value_charge": -1,
+        "tension": 8,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "妻子没有安慰你。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.58,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.3,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "妻子",
+            "text": "你不是对所有人都好。",
+            "character_id": "char_wife",
+            "voice": null,
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.68,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.22,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "妻子",
+            "text": "你只是最敢亏待，确定不会离开你的人。",
+            "character_id": "char_wife",
+            "voice": null,
+            "direction": {
+              "emotion": "anger",
+              "intensity": 0.74,
+              "rate": -1,
+              "pitch_semitones": null,
+              "volume_db": 1.0,
+              "pause_after_s": 0.3,
+              "delivery": "不喊，逐字说清"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_wife"
+        ],
+        "location": "熄灯后的厨房",
+        "frame_prompt": "In a dark kitchen lit by the range hood, the wife faces her husband across a narrow table; his untouched promotion cake plate sits between them like a barrier, both emotionally contained",
+        "motion_prompt": "She holds his gaze without raising her voice; he starts to answer then closes his mouth, slow push toward the space between them",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "image_to_video",
+        "seed": 3108,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC08_SH08.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_BB9TagzfvHdGCE0LBfc0jS6yPDgHDae8/output.png",
+          "sha256": "beddd0be42c83b5bd621818119e1f9e5a888bd748507a00507d73c578ee2523c",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3108
+        },
+        "video": {
+          "local_path": "assets/videos/E001_SC08_SH08.mp4",
+          "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_Y8LYEfmcYiYa7kD9KXV58d6XIMB6R7KY.mp4",
+          "sha256": "119cae364543a5c790b6a31001252c454796d1c02e678b71c5809b71657990c4",
+          "model": "agnes-video-v2.0",
+          "seed": 3108
+        },
+        "voice_path": "assets/audio/E001_SC08_SH08.wav"
+      },
+      {
+        "shot_id": "E001_SC09_SH09",
+        "duration_s": 7.5,
+        "narrative_function": "在下一代身上重复坏习惯，逼近不可逆后果",
+        "narration": "你答应女儿，六点前一定到剧场。五点四十，同事发来一句：“最后帮我改一页。”",
+        "beat": "escalation",
+        "cause": "你想修复家庭，却仍未学会承受拒绝的尴尬。",
+        "effect": "一个看似很小的请求再次占据了对女儿的承诺。",
+        "stakes": "女儿对父亲的信任",
+        "story_value": "守约",
+        "story_value_charge": -1,
+        "tension": 7,
+        "voice_lines": [
+          {
+            "speaker": "成年的你",
+            "text": "爸爸答应你，六点前一定到。",
+            "character_id": "char_you_adult",
+            "voice": null,
+            "direction": {
+              "emotion": "warm",
+              "intensity": 0.62,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.18,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "五点四十，同事发来一句。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.62,
+              "rate": 1,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.15,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "同事",
+            "text": "最后帮我改一页，就一页。",
+            "character_id": null,
+            "voice": "zh-CN-XiaoxiaoNeural",
+            "direction": {
+              "emotion": "urgency",
+              "intensity": 0.64,
+              "rate": 4,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.24,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_daughter"
+        ],
+        "location": "办公室与儿童剧场的交叉剪辑",
+        "frame_prompt": "Split visual composition: left, the adult man checks 5:40 on his brown watch beside a laptop and one incoming document; right, his daughter in a yellow stage dress reserves an empty front-row chair with a handmade paper star",
+        "motion_prompt": "The laptop notification pulses; the daughter straightens the paper star on the empty chair, cross-cut tension without scene drift",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3109,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC09_SH09.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_HsCgZDyFK48JBcKMWQYrV2UMKNeXJ8aU/output.png",
+          "sha256": "ebd28a5db81011290f63d12d42b8a1b22019d5acb467619777763e78c9b3cc26",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3109
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC09_SH09.wav"
+      },
+      {
+        "shot_id": "E001_SC10_SH10",
+        "duration_s": 9.5,
+        "narrative_function": "让代价落到孩子可见的具体反应上",
+        "narration": "一页变成十七页。女儿上台后，一直看着那把空椅子。轮到她时，她忘了准备一个月的台词。",
+        "beat": "crisis",
+        "cause": "你再次用“只帮一下”欺骗自己，错过了离开办公室的时机。",
+        "effect": "女儿在最需要确认的时候看到父亲缺席，并在台上失语。",
+        "stakes": "错误模式是否传给女儿",
+        "story_value": "亲子安全感",
+        "story_value_charge": -1,
+        "tension": 9,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "一页，变成十七页。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.78,
+              "rate": -1,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.32,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "女儿一直看着那把空椅子。轮到她时，她忘了准备一个月的台词。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.82,
+              "rate": -3,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.32,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "女儿",
+            "text": "爸爸……",
+            "character_id": "char_daughter",
+            "voice": null,
+            "direction": {
+              "emotion": "fear",
+              "intensity": 0.74,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": -4.0,
+              "pause_after_s": 0.35,
+              "delivery": "小声，停在没说完的地方"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_daughter"
+        ],
+        "location": "聚光灯下的儿童剧场",
+        "frame_prompt": "The young daughter freezes alone under a warm stage spotlight, looking directly at one empty front-row chair marked by a paper star; other children wait in shadow, emotionally precise wide shot",
+        "motion_prompt": "Her mouth opens but no words come; the spotlight hums while focus shifts from her frightened eyes to the empty chair",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "image_to_video",
+        "seed": 3110,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC10_SH10.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_8PNiDXVtJKuDjMF0FExhkOX4EYWxZyEy/output.png",
+          "sha256": "2fb3f84f8628e0e9a2b81d544f4e93379cc30c840913c9f88bb4db914657faf0",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3110
+        },
+        "video": {
+          "local_path": "assets/videos/E001_SC10_SH10.mp4",
+          "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_WCRkUK6WvHwdXCTfLUNrPASRfr1a9Jxn.mp4",
+          "sha256": "c909412dbff2fab499784dfb0048cedea93f26c192130f54347422d369926ae8",
+          "model": "agnes-video-v2.0",
+          "seed": 3110
+        },
+        "voice_path": "assets/audio/E001_SC10_SH10.wav"
+      },
+      {
+        "shot_id": "E001_SC11_SH11",
+        "duration_s": 6.5,
+        "narrative_function": "在低声场景中揭示代际复制，形成危机后的刺痛",
+        "narration": "回家后，女儿问：“爸爸，我也要像你一样懂事吗？”这次，你没能说出“没关系”。",
+        "beat": "consequence",
+        "cause": "女儿把父亲长期被赞美的顺从，当成了成长规则。",
+        "effect": "你意识到自己的习惯正在教女儿忽略她自己。",
+        "stakes": "女儿未来的自我边界",
+        "story_value": "父亲形象",
+        "story_value_charge": -1,
+        "tension": 6,
+        "voice_lines": [
+          {
+            "speaker": "女儿",
+            "text": "爸爸，我也要像你一样懂事吗？",
+            "character_id": "char_daughter",
+            "voice": null,
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.68,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.35,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "这次，你没能说出“没关系”。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "shame",
+              "intensity": 0.76,
+              "rate": -3,
+              "pitch_semitones": null,
+              "volume_db": -2.5,
+              "pause_after_s": 0.35,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_daughter"
+        ],
+        "location": "女儿房间门口",
+        "frame_prompt": "At the daughter's bedroom doorway, she holds the unused paper star while looking up at her father; he kneels but cannot meet her eyes, the empty chair motif visible as a small drawing",
+        "motion_prompt": "She turns the paper star in her fingers; he tries to speak, stops, and lowers his eyes, quiet locked camera",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3111,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC11_SH11.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_kiylR6UuBQy6V5Qu42YHMWN3F1RfokjA/output.png",
+          "sha256": "1e503a1c4c701512f25ce5c7c69e886aa43f6aa47ee08a6bdd714cfadf26e0c1",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3111
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC11_SH11.wav"
+      },
+      {
+        "shot_id": "E001_SC12_SH12",
+        "duration_s": 8.5,
+        "narrative_function": "把旧奖励和新代价绑成不可回避的两难选择",
+        "narration": "第二天，老板又推来一份责任书：“认下这次事故，副经理就是你。”门外，同事们都在等你点头。",
+        "beat": "choice",
+        "cause": "老板知道晋升仍是你渴望的认可，也知道你过去会服从。",
+        "effect": "你必须在被所有人喜欢与停止自我牺牲之间公开选择。",
+        "stakes": "晋升、团队关系与新建立的边界",
+        "story_value": "选择权",
+        "story_value_charge": 1,
+        "tension": 9,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "第二天，老板又推来一份责任书。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.72,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.2,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "老板",
+            "text": "认下这次事故，副经理就是你。",
+            "character_id": "char_boss",
+            "voice": null,
+            "direction": {
+              "emotion": "tension",
+              "intensity": 0.76,
+              "rate": null,
+              "pitch_semitones": -2.2,
+              "volume_db": 2.0,
+              "pause_after_s": 0.28,
+              "delivery": "缓慢、确定，像在给恩赐"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "门外，所有人都在等你点头。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "fear",
+              "intensity": 0.72,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.3,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_boss"
+        ],
+        "location": "再次出现的玻璃会议室",
+        "frame_prompt": "The same glass meeting room mirrors the earlier scene: manager pushes a new responsibility form toward the employee, but this time colleagues watch through the glass and a promotion badge lies beside the pen",
+        "motion_prompt": "The pen rolls toward his hand and stops; reflections of waiting colleagues surround him as he slowly straightens his posture",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3112,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC12_SH12.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_2RJIeZuEYxkX6dA9CLiDxeP2ZX1DGpMF/output.png",
+          "sha256": "d9de0249e6911683045d43daba730c53be1887d0d96494f6eb74e7e7c1b0170e",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3112
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC12_SH12.wav"
+      },
+      {
+        "shot_id": "E001_SC13_SH13",
+        "duration_s": 9.0,
+        "narrative_function": "用公开且不可撤回的行动完成高潮",
+        "narration": "你打开保存的邮件记录，第一次没有先道歉：“这不是我的责任。我也不会再替别人签字。”",
+        "beat": "climax",
+        "cause": "女儿的问题让继续顺从的代价大于被讨厌的恐惧。",
+        "effect": "真实责任被看见，你也公开切断了旧的交换规则。",
+        "stakes": "当场失去晋升并被团队排斥",
+        "story_value": "自我尊重",
+        "story_value_charge": 1,
+        "tension": 10,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "你打开保存的邮件记录。第一次，没有先道歉。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "resolve",
+              "intensity": 0.78,
+              "rate": -1,
+              "pitch_semitones": null,
+              "volume_db": 1.0,
+              "pause_after_s": 0.28,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "成年的你",
+            "text": "这不是我的责任。",
+            "character_id": "char_you_adult",
+            "voice": null,
+            "direction": {
+              "emotion": "resolve",
+              "intensity": 0.86,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": 2.5,
+              "pause_after_s": 0.25,
+              "delivery": "不喊，正视老板"
+            }
+          },
+          {
+            "speaker": "成年的你",
+            "text": "我也不会再替别人签字。",
+            "character_id": "char_you_adult",
+            "voice": null,
+            "direction": {
+              "emotion": "resolve",
+              "intensity": 0.94,
+              "rate": -2,
+              "pitch_semitones": -1.2,
+              "volume_db": 3.0,
+              "pause_after_s": 0.35,
+              "delivery": "声音稳，句号落地"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_boss"
+        ],
+        "location": "会议桌尽头的公开拒绝",
+        "frame_prompt": "Exactly two adult men and no other people. Low close view across a meeting table during a tense confrontation. In the foreground, the bespectacled employee's open palm actively slides an unsigned blank responsibility form away from himself toward the manager. His open laptop shows abstract evidence blocks with no readable text. The employee has pressed lips and a stern determined gaze. Across the table, the navy-suited manager recoils with a startled angry expression. No smiles, no handshake, no duplicate people",
+        "motion_prompt": "He rotates the laptop, then firmly slides the unsigned form back; room reflections settle as camera makes a deliberate push in",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "image_to_video",
+        "seed": 3113,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC13_SH13.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_nlvcsbvF2eERyN4rohGdcfx3mT9KUfcx/output.png",
+          "sha256": "b1f6809e9a0b54282c46bfe7a1096c148c1986e4e6190dc0f8022b4cbf6b37d7",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3113
+        },
+        "video": {
+          "local_path": "assets/videos/E001_SC13_SH13.mp4",
+          "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_UH5CcZsG92UMqP96b8gfsTqLz7oeqtzb.mp4",
+          "sha256": "bd38f9a67826f7ae770b9aad85edc8f0d6531f5308e84f80157ee988a018aa20",
+          "model": "agnes-video-v2.0",
+          "seed": 3113
+        },
+        "voice_path": "assets/audio/E001_SC13_SH13.wav"
+      },
+      {
+        "shot_id": "E001_SC14_SH14",
+        "duration_s": 7.0,
+        "narrative_function": "拒绝童话式奖励，展示改变首先要付的现实账单",
+        "narration": "晋升取消，你被调去冷部门。同事不再叫你“老好人”，有人说你变了。是的，你确实变了。",
+        "beat": "consequence",
+        "cause": "你公开拒绝了老板和团队依赖的替罪规则。",
+        "effect": "你承担职业损失，也证明边界不是一句无成本口号。",
+        "stakes": "收入、名声与同事关系",
+        "story_value": "外部认可",
+        "story_value_charge": -1,
+        "tension": 8,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "晋升取消，你被调去冷部门。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.66,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.18,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "同事",
+            "text": "他现在变得真自私。",
+            "character_id": null,
+            "voice": "zh-CN-XiaoxiaoNeural",
+            "direction": {
+              "emotion": "anger",
+              "intensity": 0.5,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": -1.0,
+              "pause_after_s": 0.2,
+              "delivery": "远处窃窃私语"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "是的，你确实变了。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "resolve",
+              "intensity": 0.66,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.3,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult"
+        ],
+        "location": "档案室般的冷部门",
+        "frame_prompt": "The adult man carries one cardboard box into a quiet archive department under cool fluorescent light; former coworkers whisper behind frosted glass, his posture tired but no longer folded",
+        "motion_prompt": "He places the box down, hears distant whispers, then calmly straightens his brown watch and begins arranging the desk",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3114,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC14_SH14.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_zJg3t0XE2DOvvXynAF2JSIqeFjT3SFpp/output.png",
+          "sha256": "c78d70c59982949dd0c3219fc0c7298067bdfb38ace0126fd4f97dbae03b2a94",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3114
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC14_SH14.wav"
+      },
+      {
+        "shot_id": "E001_SC15_SH15",
+        "duration_s": 10.5,
+        "narrative_function": "用准时到场而非道理开始修复关系",
+        "narration": "下一场演出，你提前二十分钟坐到台下。女儿找见你时，先愣了一下，才把那颗纸星星贴回椅背。",
+        "beat": "resolution",
+        "cause": "你接受职业损失，并把家庭承诺第一次排在请求之前。",
+        "effect": "女儿得到一次可验证的新经验，信任开始修复。",
+        "stakes": "改变能否持续",
+        "story_value": "亲子信任",
+        "story_value_charge": 1,
+        "tension": 5,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "下一场演出，你提前二十分钟坐到台下。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "warm",
+              "intensity": 0.58,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.2,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "女儿先愣了一下，才把纸星星贴回你的椅背。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "relief",
+              "intensity": 0.7,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.28,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "成年的你",
+            "text": "对不起。爸爸这次在。",
+            "character_id": "char_you_adult",
+            "voice": null,
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.62,
+              "rate": -3,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.28,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_adult",
+          "char_daughter"
+        ],
+        "location": "再次亮起的儿童剧场",
+        "frame_prompt": "The father sits twenty minutes early in the once-empty front-row chair; on stage, his daughter notices him and carefully attaches the paper star to the chair back, warm amber light returns",
+        "motion_prompt": "She freezes in surprise, then smiles only slightly and presses the paper star onto the chair; he remains present, gentle push in",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3115,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC15_SH15.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_BekE1ci7EMGXqUy1lofcpxSafzNhZSXx/output.png",
+          "sha256": "f0a975b0dbac81b521a37b01b0082bb14dac832406498209cb703179d8f2c56b",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3115
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC15_SH15.wav"
+      },
+      {
+        "shot_id": "E001_SC16_SH16",
+        "duration_s": 10.0,
+        "narrative_function": "证明改变不是从此不帮人，而是分配责任",
+        "narration": "母亲住院，你仍去照顾，却第一次在家庭群里排班：“周二周四我来，其他时间大家分。”",
+        "beat": "resolution",
+        "cause": "你已经明白承担责任不等于独自吞下所有责任。",
+        "effect": "兄妹开始共同照护；有人不满，但母亲得到更稳定的陪伴。",
+        "stakes": "边界是否能进入真实家庭关系",
+        "story_value": "可持续的照护",
+        "story_value_charge": 1,
+        "tension": 4,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "母亲住院，你仍然去照顾。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "warm",
+              "intensity": 0.55,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.17,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "年长的你",
+            "text": "周二周四我来。其他时间，大家一起分。",
+            "character_id": "char_you_elder",
+            "voice": null,
+            "direction": {
+              "emotion": "resolve",
+              "intensity": 0.68,
+              "rate": -2,
+              "pitch_semitones": null,
+              "volume_db": 1.0,
+              "pause_after_s": 0.25,
+              "delivery": "平静、清楚，不解释过多"
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "有人不高兴，你没有急着把话收回去。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "relief",
+              "intensity": 0.56,
+              "rate": null,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.28,
+              "delivery": ""
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_elder"
+        ],
+        "location": "医院走廊的家庭排班表旁",
+        "frame_prompt": "The older man sits beside his mother's hospital bed while a simple shared family schedule with abstract colored blocks is visible on a tablet; several siblings' hands take different shifts",
+        "motion_prompt": "He calmly places four colored shift cards across the week; other hands take their cards, his shoulders remain relaxed",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3116,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC16_SH16.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_vTJDbRKmLaj2EaYLalhEJ5JL0FkRpCOo/output.png",
+          "sha256": "37c50fb19ff68f96a880fbf48da38f19e1a85ee6a0f38823f7a1fdb75dcc8df6",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3116
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC16_SH16.wav"
+      },
+      {
+        "shot_id": "E001_SC17_SH17",
+        "duration_s": 11.5,
+        "narrative_function": "回收好评悖论，以所得与损失同时结束副本",
+        "narration": "你失去过好评、一次晋升和几个只爱你顺从的人，却没再把最重要的人排在最后。副本结束：真正的善良，不该拿自己的一生垫付。",
+        "beat": "echo",
+        "cause": "你持续用具体边界替代自动答应。",
+        "effect": "你不再被所有人喜欢，却保住了自我与亲密关系。",
+        "stakes": "一生如何定义善良",
+        "story_value": "完整的人生",
+        "story_value_charge": 1,
+        "tension": 3,
+        "voice_lines": [
+          {
+            "speaker": "旁白",
+            "text": "你失去过好评、一次晋升，和几个只爱你顺从的人。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "hurt",
+              "intensity": 0.58,
+              "rate": 2,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.28,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "却没再把最重要的人，排在最后。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "relief",
+              "intensity": 0.72,
+              "rate": 1,
+              "pitch_semitones": null,
+              "volume_db": null,
+              "pause_after_s": 0.35,
+              "delivery": ""
+            }
+          },
+          {
+            "speaker": "旁白",
+            "text": "副本结束。真正的善良，不该拿自己的一生垫付。",
+            "character_id": null,
+            "voice": "zh-CN-YunyangNeural",
+            "direction": {
+              "emotion": "resolve",
+              "intensity": 0.72,
+              "rate": 0,
+              "pitch_semitones": -0.8,
+              "volume_db": 0.5,
+              "pause_after_s": 0.45,
+              "delivery": "最后一句稳定，不煽情，句号后留白"
+            }
+          }
+        ],
+        "character_ids": [
+          "char_you_elder",
+          "char_wife_elder",
+          "char_daughter_adult"
+        ],
+        "location": "傍晚家庭餐桌与空椅子的终局回响",
+        "frame_prompt": "At a warm evening family table, a 58-year-old gray-templed man sits with his 57-year-old wife and their clearly adult 28-year-old daughter wearing a mustard blouse and tiny paper-star pendant; exactly three adults, no children. One extra chair remains empty but no one is waiting for him now, a childhood paper star preserved under glass nearby",
+        "motion_prompt": "He sets his phone face down before it rings again; family hands continue serving dinner, camera slowly pulls back into warm light",
+        "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+        "render_mode": "still_motion",
+        "seed": 3117,
+        "status": "RENDERED",
+        "frame": {
+          "local_path": "assets/frames/E001_SC17_SH17.png",
+          "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_hK9Di2rfm0y1g7vNv3OoOx6ASkggVBEE/output.png",
+          "sha256": "cc09b8b78de9338a581161b330ddf335ed27fa9213df84b1b7bc80af4670d72e",
+          "model": "agnes-image-2.1-flash",
+          "seed": 3117
+        },
+        "video": {
+          "local_path": null,
+          "source_url": null,
+          "sha256": null,
+          "model": null,
+          "seed": null
+        },
+        "voice_path": "assets/audio/E001_SC17_SH17.wav"
+      }
+    ]
+  },
+  "video": "C:\\Users\\Wph\\Documents\\AI漫剧\\projects\\life_copy_boundaries\\renders\\E001_final.mp4",
+  "qc": {
+    "passed": true,
+    "file": "C:\\Users\\Wph\\Documents\\AI漫剧\\projects\\life_copy_boundaries\\renders\\E001_final.mp4",
+    "duration_s": 143.541016,
+    "width": 1080,
+    "height": 1920,
+    "fps": 24.0,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "has_video": true,
+    "has_audio": true,
+    "errors": []
+  },
+  "generated_video_shots": 6,
+  "still_fallback_shots": 11
+}

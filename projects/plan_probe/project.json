@@ -1,0 +1,6 @@
+{
+  "project_id": "plan_probe",
+  "created_at": "2026-07-28T08:06:41.358798+00:00",
+  "source_script": "source/episode_001.txt",
+  "episode_file": "episodes/E001/episode.json"
+}

@@ -1,0 +1,519 @@
+{
+  "episode_id": "E001",
+  "title": "海风替你翻页",
+  "logline": "一个年轻人回到海边小城守住旧书店，也守住了几代人的记忆。",
+  "style_bible": "original minimalist Chinese 2D editorial cartoon, flat hand-drawn animation, soft paper grain, rounded human figures with simple expressive eyes, clean charcoal outlines, sea-glass teal, warm ochre and cream palette, quiet coastal small-town atmosphere, restrained composition, gentle natural light, no resemblance to any existing IP",
+  "output_ratio": "9:16",
+  "output_width": 1080,
+  "output_height": 1920,
+  "fps": 24,
+  "characters": [
+    {
+      "character_id": "char_you_young",
+      "name": "年轻的你",
+      "description": "22-year-old Chinese man, kind oval face, short neat black hair, simple dot eyes, moss-green overshirt over a cream T-shirt, navy trousers, a narrow teal woven bracelet shaped like a bookmark",
+      "visual_anchor": "oval face, short neat black hair, moss-green overshirt, cream T-shirt, narrow teal bookmark bracelet",
+      "voice": "Microsoft Huihui Desktop",
+      "reference": {
+        "local_path": "assets/characters/char_you_young.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/970987937e2e478bbf34a7bfe2c9cfe4.png",
+        "sha256": "fee29eb0113fecc33548c61db845332ed902ad6f93fb3b6280984135f19301cf",
+        "model": "agnes-image-2.1-flash",
+        "seed": null
+      }
+    },
+    {
+      "character_id": "char_you_adult",
+      "name": "中年的你",
+      "description": "42-year-old Chinese man, the older version of the same person, kind oval face, short black hair with faint gray temples, simple dot eyes, forest-green cardigan, cream shop apron, the same narrow teal bookmark bracelet",
+      "visual_anchor": "same oval face and calm eyes, faint gray temples, forest-green cardigan, cream apron, narrow teal bookmark bracelet",
+      "voice": "Microsoft Huihui Desktop",
+      "reference": {
+        "local_path": "assets/characters/char_you_adult.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/10f7da8c255b41408478b87c9d549113.png",
+        "sha256": "7d284df61abed310e29a9e9ee4b87b8d42deea1a41589e448fd83edf44480b48",
+        "model": "agnes-image-2.1-flash",
+        "seed": null
+      }
+    },
+    {
+      "character_id": "char_you_elder",
+      "name": "年老的你",
+      "description": "67-year-old Chinese man, the elderly version of the same person, warm oval face, short silver hair, simple dot eyes, forest-green knit cardigan, cream shirt, the same narrow teal bookmark bracelet",
+      "visual_anchor": "warm oval face, short silver hair, forest-green knit cardigan, cream shirt, narrow teal bookmark bracelet",
+      "voice": "Microsoft Huihui Desktop",
+      "reference": {
+        "local_path": "assets/characters/char_you_elder.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/e523a81f241a40a3a03391c317267874.png",
+        "sha256": "b6f1bb8e169113a87bd76be7d7e61b12ca07be03748a17470ceaae499fa1cbb2",
+        "model": "agnes-image-2.1-flash",
+        "seed": null
+      }
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "E001_SC01_SH01",
+      "duration_s": 5.5,
+      "narrative_function": "一句话建立副本与终身命题",
+      "narration": "今天体验的人生副本是：在海边小城，守一家旧书店的一生。",
+      "character_ids": [
+        "char_you_young"
+      ],
+      "location": "海边旧书店门口",
+      "frame_prompt": "A young man stands before a tiny weathered second-hand bookshop on a quiet coastal lane, sea visible at the end of the street, one warm lamp glowing inside, inviting wide establishing shot",
+      "motion_prompt": "Sea breeze moves the shop awning and a few paper tags, warm lamp flickers softly, slow push toward the doorway",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2201,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC01_SH01.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_ZuQOBL1oxXrbqxesKf6DQrtbrbbmdpOR/output.png",
+        "sha256": "7f7e8349892a25127f66f7a6c0c691e218e8b9c68690a78c75e98f58cb3af541",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2201
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC01_SH01.wav"
+    },
+    {
+      "shot_id": "E001_SC01_SH02",
+      "duration_s": 6.0,
+      "narrative_function": "用反向列车完成身份选择",
+      "narration": "二十二岁毕业那天，你没挤上北去的列车，而是坐了六小时慢车回家。",
+      "character_ids": [
+        "char_you_young"
+      ],
+      "location": "沿海慢车车厢",
+      "frame_prompt": "The young man sits alone by the window of an old local train, graduation folder on his knees, modern city receding behind while coastline appears ahead, reflective medium shot",
+      "motion_prompt": "The train moves along the coast, sunlight and shadows slide across his face, he looks from the city toward the sea, gentle lateral camera drift",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "image_to_video",
+      "seed": 2202,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC01_SH02.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_bRoOuFKUYo3BHr5winvYGLiucJy9kYqX/output.png",
+        "sha256": "79e3a18fdffcde68178df4437fe164e248e0851740171e2bf20b848952313c89",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2202
+      },
+      "video": {
+        "local_path": "assets/videos/E001_SC01_SH02.mp4",
+        "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_ycbMN8qoMnSoZYNvJFCcuxKN7wOg7DHW.mp4",
+        "sha256": "c7e28367b4f9bf7c740cf949c2e92c5beede3c8f025f5e7845a39e7e57dd8d9d",
+        "model": "agnes-video-v2.0",
+        "seed": 2202
+      },
+      "voice_path": "assets/audio/E001_SC01_SH02.wav"
+    },
+    {
+      "shot_id": "E001_SC02_SH03",
+      "duration_s": 6.0,
+      "narrative_function": "落地现实并制造轻微挫折",
+      "narration": "你盘下外婆留下的三十平米小店，第一周只卖出两本旧杂志。",
+      "character_ids": [
+        "char_you_young"
+      ],
+      "location": "旧书店室内",
+      "frame_prompt": "Inside a cramped dusty bookshop, the young man paints a small price sign while two lonely magazines sit beside an almost empty cash box, stacked books and a leaking ceiling bucket",
+      "motion_prompt": "Dust glows in a sunbeam, one drop falls into the bucket, slow downward pan from crowded shelves to the nearly empty cash box",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2203,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC02_SH03.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_X9rEdY8KWDybWKZMyGhPC3SHxdJNBpKu/output.png",
+        "sha256": "d452d9896edf346379a00d8e0c666abdbfe4826503bc1f79437ffb5205f8dd61",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2203
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC02_SH03.wav"
+    },
+    {
+      "shot_id": "E001_SC02_SH04",
+      "duration_s": 6.0,
+      "narrative_function": "用第一位顾客赋予坚持意义",
+      "narration": "暴雨夜，一个攥着硬币的孩子买走旧书，你第一次觉得这店该留下。",
+      "character_ids": [
+        "char_you_young"
+      ],
+      "location": "暴雨中的旧书店",
+      "frame_prompt": "Exactly two people: one adult young shopkeeper and one visibly small 8-year-old schoolboy; the child wears a yellow raincoat and school backpack and opens his tiny palm of coins while the shopkeeper gently hands him a worn adventure book, warm bookshop interior against blue storm rain, no adult customer",
+      "motion_prompt": "Rain streams down the window, the child slides the coins forward and receives the book with both hands, subtle emotional push in",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2204,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC02_SH04.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_XxRtscU1TxxaGpsM8MVvqUa7fLgRbA3R/output.png",
+        "sha256": "5c7f067d5d5525478441d57bf50f43c71f6bd8ad9689c990961837a6e383e1f6",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2204
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC02_SH04.wav"
+    },
+    {
+      "shot_id": "E001_SC03_SH05",
+      "duration_s": 6.5,
+      "narrative_function": "建立可循环的日常质感",
+      "narration": "从此九点开门、六点关灯。赚得不多，却总能闻见纸张和海风。",
+      "character_ids": [
+        "char_you_young"
+      ],
+      "location": "旧书店的一天",
+      "frame_prompt": "A quiet day inside the coastal bookshop, the young man opens wooden shutters, a small cat sleeps on books, sea light crosses rows of worn spines, wall clock suggests a steady routine",
+      "motion_prompt": "Shutters open to sea light, pages flutter gently, the cat raises its head, a calm time-lapse feeling without changing the scene",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2205,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC03_SH05.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_rc2EFRUSrgWrSDsbe2U64qFjqU1ssGHY/output.png",
+        "sha256": "953929ce5f69439b4150cc64f154cbd14457254554bcf1812eeb830e4c4b5ab0",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2205
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC03_SH05.wav"
+    },
+    {
+      "shot_id": "E001_SC04_SH06",
+      "duration_s": 6.0,
+      "narrative_function": "让爱情从日常中自然发生",
+      "narration": "二十七岁，她来躲雨，借走一本诗集，也把往后的周末留在这里。",
+      "character_ids": [
+        "char_you_young"
+      ],
+      "location": "雨天旧书店",
+      "frame_prompt": "A young woman with a short chestnut bob stands under the bookshop awning holding a cream poetry book, the young shopkeeper offers a dry towel, both sharing a shy smile through warm rainy light",
+      "motion_prompt": "Raindrops fall beyond the awning, she accepts the towel and both exchange a quiet smile, slow intimate push in",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2206,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC04_SH06.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_ArCNZL7CQ7VbIAp7gR76RDhftS7fKSeg/output.png",
+        "sha256": "e76b1f5bf80a498591d49f90833840a0a7c13f4f0c6302bfee13d31093d1bd12",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2206
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC04_SH06.wav"
+    },
+    {
+      "shot_id": "E001_SC04_SH07",
+      "duration_s": 6.0,
+      "narrative_function": "用低成本婚礼强化价值观",
+      "narration": "你们的婚礼只有六桌，蜜月是重新刷墙，把仓库改成小小的家。",
+      "character_ids": [
+        "char_you_young"
+      ],
+      "location": "书店后屋",
+      "frame_prompt": "Newly married couple in simple aprons repaint the back room of the bookshop together, six modest wedding tables glimpsed in a small photo on the wall, paint roller and warm domestic clutter",
+      "motion_prompt": "They roll cream paint onto the wall, exchange a playful glance, dust motes drift in afternoon light, steady medium shot",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2207,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC04_SH07.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_0MsgTNI0sN8RabwqN0SyMXAJtns8uzsf/output.png",
+        "sha256": "eb4bb24d86196cd3b6fbde87d59b7d40310b918382e32bbd0f2206b42847e489",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2207
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC04_SH07.wav"
+    },
+    {
+      "shot_id": "E001_SC05_SH08",
+      "duration_s": 6.5,
+      "narrative_function": "把亲子关系落到具体细节",
+      "narration": "三十二岁，孩子出生。摇篮旁不是早教课，而是你读到睡着的故事。",
+      "character_ids": [],
+      "location": "书店阁楼小家",
+      "frame_prompt": "Exactly three people and no duplicates: one 31-year-old Chinese father with short black hair, moss-green overshirt and teal woven bracelet sleeps slumped on a low stool with an open children's picture book in his lap; one young Chinese mother gently covers his shoulders; one sleeping infant lies in a clearly visible small wooden cradle in the foreground, bookshelves and moonlit sea outside, no adult bed, no extra people",
+      "motion_prompt": "The cradle rocks almost imperceptibly, a page lifts in the sea breeze, his wife gently lays down the blanket, slow overhead drift",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2208,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC05_SH08.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/t2i/5c5e3b023dfe4c59b5886d2165360ba2.png",
+        "sha256": "71a20a00a7b043ff165f02a9d59b713cbc787b18fc09ac79fce2b498eeafae40",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2208
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC05_SH08.wav"
+    },
+    {
+      "shot_id": "E001_SC06_SH09",
+      "duration_s": 6.5,
+      "narrative_function": "设置中段危机避免纯流水账",
+      "narration": "第十年，电子书和连锁店进了县城，连续三个月，账本都写着亏损。",
+      "character_ids": [
+        "char_you_adult"
+      ],
+      "location": "冷清的旧书店",
+      "frame_prompt": "The adult bookseller sits behind an empty counter studying a ledger with three simple red downward marks, a generic modern glass chain store with a blank illuminated facade visible across the street, a phone shows abstract geometric blocks, no readable text anywhere, cold evening mood",
+      "motion_prompt": "Phone ads scroll outside, the red figures remain still, he closes the ledger slowly and looks at rows of empty chairs, restrained pull back",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2209,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC06_SH09.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_nmfRPcN6OOZVRpJKyo4RQudAqXPUiq1S/output.png",
+        "sha256": "5a574113c56bc9aca034106b6a5e67a4efaf36c8718a8c796b4e1d88f0b4f1e0",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2209
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC06_SH09.wav"
+    },
+    {
+      "shot_id": "E001_SC06_SH10",
+      "duration_s": 6.0,
+      "narrative_function": "以行动化解危机并抬升人群关系",
+      "narration": "你白天修旧书，晚上开免费读书会，慢慢把一排排空椅子坐满。",
+      "character_ids": [
+        "char_you_adult"
+      ],
+      "location": "夜间读书会",
+      "frame_prompt": "The adult bookseller repairs a torn book at a long table while a small evening reading circle gradually gathers around him, children, workers and elders filling mismatched chairs under warm lamps",
+      "motion_prompt": "Hands mend a page, several townspeople settle into the remaining chairs, warm lamps brighten slightly, gentle orbit around the table",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "image_to_video",
+      "seed": 2210,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC06_SH10.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_C8FN0ZSWo1RnI9vvmF3Vl6iVYZxt0vD4/output.png",
+        "sha256": "ba9e60c7f43321e908d89a85341bf0c5aacc20097ce345bea50b010fe26543e5",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2210
+      },
+      "video": {
+        "local_path": "assets/videos/E001_SC06_SH10.mp4",
+        "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_eajIlMwEhMSaF0hN2D41BeWcbXiGAePu.mp4",
+        "sha256": "fe9e380cc7a3c7d9653ad04ada863c5b2895236f578a9a6666104799014bf87f",
+        "model": "agnes-video-v2.0",
+        "seed": 2210
+      },
+      "voice_path": "assets/audio/E001_SC06_SH10.wav"
+    },
+    {
+      "shot_id": "E001_SC07_SH11",
+      "duration_s": 7.0,
+      "narrative_function": "把书店转化为小城记忆容器",
+      "narration": "有人带来泛黄的家书，有人托你补毕业照。书店开始替小城保管记忆。",
+      "character_ids": [
+        "char_you_adult"
+      ],
+      "location": "旧书修复桌",
+      "frame_prompt": "Close view of the bookseller's careful hands restoring a yellowed family letter and an old graduation photograph, townspeople wait nearby with small memory boxes, poetic warm light",
+      "motion_prompt": "A soft brush clears dust from the photograph, paper edges settle beneath glass weights, camera glides slowly across the keepsakes",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2211,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC07_SH11.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_0ceWVauHaoLo2s4wI7Tgygz4iUHORzkB/output.png",
+        "sha256": "24aac597593dee099ed152cd6e9a3368360e0c36aab84200964345bad59ae272",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2211
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC07_SH11.wav"
+    },
+    {
+      "shot_id": "E001_SC08_SH12",
+      "duration_s": 7.0,
+      "narrative_function": "用照护父亲增加真实代价",
+      "narration": "四十五岁，父亲住院。你每天五点关门，陪他走完医院后的那段海堤。",
+      "character_ids": [
+        "char_you_adult"
+      ],
+      "location": "傍晚海堤",
+      "frame_prompt": "The adult man walks slowly beside his recovering elderly father along a coastal seawall at sunset, one supports the other's elbow, closed shop key visible in his hand",
+      "motion_prompt": "Their steps move in quiet sync, sea grass bends in the wind, the father pauses and the son steadies him, slow side tracking",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2212,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC08_SH12.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_HPeccpievimtzBRoqgijIRlbrnYWjxvR/output.png",
+        "sha256": "c8917075244600587b3d53a18b6fb5dbe8943b35049b267ec2464db77adab289",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2212
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC08_SH12.wav"
+    },
+    {
+      "shot_id": "E001_SC09_SH13",
+      "duration_s": 7.0,
+      "narrative_function": "让孩子远行形成代际回声",
+      "narration": "五十八岁，孩子决定去远方。你没让他继承书店，只把钥匙放回口袋。",
+      "character_ids": [
+        "char_you_adult"
+      ],
+      "location": "海边车站",
+      "frame_prompt": "At a small coastal station, the 58-year-old bookseller hugs his 25-year-old adult son beside a departing train; the adult son carries a large travel backpack and rolling suitcase, no children in frame, brass shop key visible in the father's hand, bittersweet dawn",
+      "motion_prompt": "The train doors prepare to close, they release the hug, he slips the key into his pocket and nods, restrained pull back",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2213,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC09_SH13.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_7VJ5GY5qpsbkYnQjnyABcoE7KnWHRqib/output.png",
+        "sha256": "538fb402a49530d324d91d215d7bf4211ae166b251c256fcc766d089720dc41e",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2213
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC09_SH13.wav"
+    },
+    {
+      "shot_id": "E001_SC10_SH14",
+      "duration_s": 6.0,
+      "narrative_function": "闭合第一位顾客伏笔",
+      "narration": "六十七岁，你把店交给当年买书的孩子，他已成了镇上的语文老师。",
+      "character_ids": [
+        "char_you_elder"
+      ],
+      "location": "旧书店门口",
+      "frame_prompt": "The elderly bookseller hands the brass key across the counter to a grown Chinese language teacher who holds the same worn adventure book from childhood, morning sunlight and full shelves",
+      "motion_prompt": "The old man places the key into the teacher's palm, both hands close around it, pages flutter and sunlight widens across the counter, slow push in",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "image_to_video",
+      "seed": 2214,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC10_SH14.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_vmALnsM0kMgCOETTH9DdmxpeA0Lgad7S/output.png",
+        "sha256": "7cab567ad2daea9715066cedfecb47313accaebf6369f1b658b29f817815a674",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2214
+      },
+      "video": {
+        "local_path": "assets/videos/E001_SC10_SH14.mp4",
+        "source_url": "https://platform-outputs.agnes-ai.space/videos/agnes-video-v2.0/task_voNcKZac9XM5MXQX6lFCpI6cQ8qgSg6W.mp4",
+        "sha256": "f5ca958465390d58ed4e5464a3130da0ed3ce63846a88372b6e533a3c7a79ac6",
+        "model": "agnes-video-v2.0",
+        "seed": 2214
+      },
+      "voice_path": "assets/audio/E001_SC10_SH14.wav"
+    },
+    {
+      "shot_id": "E001_SC11_SH15",
+      "duration_s": 7.0,
+      "narrative_function": "以可传播金句和意象收束",
+      "narration": "你没成为时代封面，却为一些人的青春亮过灯。副本结束，海风仍替你翻页。",
+      "character_ids": [
+        "char_you_elder"
+      ],
+      "location": "夕阳下的旧书店",
+      "frame_prompt": "The elderly man walks away along the glowing coastal lane while the bookshop remains open behind him, younger readers inside, an open book on the windowsill turned by sea breeze, expansive sunset",
+      "motion_prompt": "A sea breeze turns one page, the shop lamp glows, he walks toward the orange horizon, very slow pull back and gentle fade",
+      "negative_prompt": "identity drift, outfit change, extra limbs, deformed hands, text, logo, watermark, photorealistic",
+      "render_mode": "still_motion",
+      "seed": 2215,
+      "status": "RENDERED",
+      "frame": {
+        "local_path": "assets/frames/E001_SC11_SH15.png",
+        "source_url": "https://platform-outputs.agnes-ai.space/images/i2i/task_mWsKbM1q4GLfmirinpUb3GiS2ZrZA7Fc/output.png",
+        "sha256": "f1b3ac0bc08bc903dc7b2cb14b84474d884e63f4b94e1b77f965d94e75f323a6",
+        "model": "agnes-image-2.1-flash",
+        "seed": 2215
+      },
+      "video": {
+        "local_path": null,
+        "source_url": null,
+        "sha256": null,
+        "model": null,
+        "seed": null
+      },
+      "voice_path": "assets/audio/E001_SC11_SH15.wav"
+    }
+  ]
+}

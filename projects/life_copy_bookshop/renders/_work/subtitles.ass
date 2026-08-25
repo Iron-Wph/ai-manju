@@ -1,0 +1,33 @@
+﻿[Script Info]
+Title: 海风替你翻页
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Subtitle,Microsoft YaHei,54,&H00FFFFFF,&H000000FF,&H00101826,&HA0000000,-1,0,0,0,100,100,1,0,1,3,1,2,80,80,150,1
+Style: AILabel,Microsoft YaHei,28,&H00FFFFFF,&H000000FF,&H80101826,&H80000000,0,0,0,0,100,100,0,0,3,1,0,7,30,30,30,1
+Style: Title,Microsoft YaHei,42,&H00FFFFFF,&H000000FF,&H00101826,&H90000000,-1,0,0,0,100,100,2,0,1,2,1,8,50,50,70,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:01:35.00,AILabel,,0,0,0,,AI生成内容
+Dialogue: 1,0:00:00.00,0:00:03.00,Title,,0,0,0,,海风替你翻页
+Dialogue: 0,0:00:00.00,0:00:05.50,Subtitle,,0,0,0,,今天体验的人生副本是：\N在海边小城，守一家旧书店的一生。
+Dialogue: 0,0:00:05.50,0:00:11.50,Subtitle,,0,0,0,,二十二岁毕业那天，\N你没挤上北去的列车，\N而是坐了六小时慢车回家。
+Dialogue: 0,0:00:11.50,0:00:17.50,Subtitle,,0,0,0,,你盘下外婆留下的三十平米小店，\N第一周只卖出两本旧杂志。
+Dialogue: 0,0:00:17.50,0:00:23.50,Subtitle,,0,0,0,,暴雨夜，一个攥着硬币的孩子买走旧\N书，你第一次觉得这店该留下。
+Dialogue: 0,0:00:23.50,0:00:30.00,Subtitle,,0,0,0,,从此九点开门、六点关灯。\N赚得不多，却总能闻见纸张和海风。
+Dialogue: 0,0:00:30.00,0:00:36.00,Subtitle,,0,0,0,,二十七岁，她来躲雨，\N借走一本诗集，也把往后的周末留在\N这里。
+Dialogue: 0,0:00:36.00,0:00:42.00,Subtitle,,0,0,0,,你们的婚礼只有六桌，\N蜜月是重新刷墙，把仓库改成小小的\N家。
+Dialogue: 0,0:00:42.00,0:00:48.50,Subtitle,,0,0,0,,三十二岁，孩子出生。\N摇篮旁不是早教课，\N而是你读到睡着的故事。
+Dialogue: 0,0:00:48.50,0:00:55.00,Subtitle,,0,0,0,,第十年，电子书和连锁店进了县城，\N连续三个月，账本都写着亏损。
+Dialogue: 0,0:00:55.00,0:01:01.00,Subtitle,,0,0,0,,你白天修旧书，晚上开免费读书会，\N慢慢把一排排空椅子坐满。
+Dialogue: 0,0:01:01.00,0:01:08.00,Subtitle,,0,0,0,,有人带来泛黄的家书，\N有人托你补毕业照。\N书店开始替小城保管记忆。
+Dialogue: 0,0:01:08.00,0:01:15.00,Subtitle,,0,0,0,,四十五岁，父亲住院。\N你每天五点关门，陪他走完医院后的\N那段海堤。
+Dialogue: 0,0:01:15.00,0:01:22.00,Subtitle,,0,0,0,,五十八岁，孩子决定去远方。\N你没让他继承书店，\N只把钥匙放回口袋。
+Dialogue: 0,0:01:22.00,0:01:28.00,Subtitle,,0,0,0,,六十七岁，你把店交给当年买书的孩\N子，他已成了镇上的语文老师。
+Dialogue: 0,0:01:28.00,0:01:35.00,Subtitle,,0,0,0,,你没成为时代封面，\N却为一些人的青春亮过灯。\N副本结束，海风仍替你翻页。
